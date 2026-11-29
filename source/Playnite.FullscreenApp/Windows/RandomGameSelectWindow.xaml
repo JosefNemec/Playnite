@@ -60,10 +60,20 @@
                                          Style="{StaticResource MessageBoxButton}"
                                          Command="{Binding PickAnotherCommand}" />
                     </StackPanel>
-                    <pctrls:ButtonEx Content="{DynamicResource LOCPlayGame}" HorizontalAlignment="Center"
+                    <pctrls:ButtonEx HorizontalAlignment="Center"
                                      x:Name="ButtonPlay" Margin="0,10,0,0"
-                                     Style="{StaticResource MessageBoxButton}"
-                                     Command="{Binding PlayGameCommand}" MinWidth="200" />
+                                     Command="{Binding PlayGameCommand}" MinWidth="200">
+                        <pctrls:ButtonEx.Style>
+                            <Style TargetType="pctrls:ButtonEx" BasedOn="{StaticResource MessageBoxButton}">
+                                <Setter Property="Content" Value="{DynamicResource LOCInstallGame}" />
+                                <Style.Triggers>
+                                    <DataTrigger Binding="{Binding SelectedGame.IsInstalled}" Value="True">
+                                        <Setter Property="Content" Value="{DynamicResource LOCPlayGame}" />
+                                    </DataTrigger>
+                                </Style.Triggers>
+                            </Style>
+                        </pctrls:ButtonEx.Style>
+                    </pctrls:ButtonEx>
                 </StackPanel>
             </Border>
         </Grid>
