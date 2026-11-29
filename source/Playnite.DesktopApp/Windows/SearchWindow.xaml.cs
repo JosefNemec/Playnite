@@ -21,7 +21,7 @@ namespace Playnite.DesktopApp.Windows
 
     public partial class SearchWindow : WindowBase
     {
-        public SearchWindow() : base("SearchWindow", false)
+        public SearchWindow() : base("SearchWindow_V3", false)
         {
             InitializeComponent();
             Activated += SearchWindow_Activated;

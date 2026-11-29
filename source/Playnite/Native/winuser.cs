@@ -347,6 +347,13 @@ namespace Playnite.Native
         MONITOR_DEFAULTTONEAREST = 0x00000002
     }
 
+    public enum DpiType
+    {
+        Effective = 0,
+        Angular = 1,
+        Raw = 2
+    }
+
     [StructLayout(LayoutKind.Sequential, CharSet = CharSet.Auto)]
     public class MONITORINFO
     {

@@ -130,9 +130,9 @@ Die Auswahl der Option „Zur Ausschlussliste hinzufügen“ wird bei zukünftig
     <sys:String x:Key="LOCFolderLabel">Ordner</sys:String>
     <sys:String x:Key="LOCNotesLabel">Anmerkungen</sys:String>
     <sys:String x:Key="LOCAddedLabel">Hinzugefügt</sys:String>
-    <sys:String x:Key="LOCDateAddedLabel">Hinzufügedatum</sys:String>
+    <sys:String x:Key="LOCDateAddedLabel">Datum: hinzugefügt</sys:String>
     <sys:String x:Key="LOCModifiedLabel">Geändert</sys:String>
-    <sys:String x:Key="LOCDateModifiedLabel">Änderungsdatum</sys:String>
+    <sys:String x:Key="LOCDateModifiedLabel">Datum: geändert</sys:String>
     <sys:String x:Key="LOCWebsiteLabel">Website</sys:String>
     <sys:String x:Key="LOCPathLabel">Pfad</sys:String>
     <sys:String x:Key="LOCOKLabel">OK</sys:String>
@@ -329,7 +329,7 @@ Die Auswahl der Option „Zur Ausschlussliste hinzufügen“ wird bei zukünftig
     <sys:String x:Key="LOCSettingsUsedFieldsOnlyOnFilterLists">In Filter- und Explorerleisten nur zugewiesene Felder anzeigen</sys:String>
     <sys:String x:Key="LOCSettingsDisableAcceleration">Hardwarebeschleunigung deaktivieren</sys:String>
     <sys:String x:Key="LOCSettingsDisableAccelerationTooltip">Verwende diese Option bei Ruckeln oder ähnlichen Problemen der Benutzeroberfläche</sys:String>
-    <sys:String x:Key="LOCSettingsHiddenInQuickLaunch">Versteckte Spiele in Schnellstartlisten anzeigen</sys:String>
+    <sys:String x:Key="LOCSettingsHiddenInQuickLaunch">Ausgeblendete Spiele in Schnellstartlisten anzeigen</sys:String>
     <sys:String x:Key="LOCSettingsHiddenInQuickLaunchTooltip">Beeinflusst Sprung- und Infobereichslisten.</sys:String>
     <sys:String x:Key="LOCSettingsQuicLaunchItems">Anzahl der Schnellstart-Elemente</sys:String>
     <sys:String x:Key="LOCSettingsShowBackgroundWindowImage">Hintergrundbild des Spiels als Fensterhintergrund verwenden</sys:String>
@@ -551,7 +551,7 @@ Falls deaktiviert, werden alle Spiele angezeigt, die zu einem beliebigen Eintrag
     <sys:String x:Key="LOCGameIsInstalledTitle">Installiert</sys:String>
     <sys:String x:Key="LOCGameIsGameInstalledTitle">Installiert</sys:String>
     <sys:String x:Key="LOCGameIsUnInstalledTitle">Nicht installiert</sys:String>
-    <sys:String x:Key="LOCGameHiddenTitle">Versteckt</sys:String>
+    <sys:String x:Key="LOCGameHiddenTitle">Ausgeblendet</sys:String>
     <sys:String x:Key="LOCGameFavoriteTitle">Favorit</sys:String>
     <sys:String x:Key="LOCGameHdrTitle">HDR-Unterstützung aktivieren</sys:String>
     <sys:String x:Key="LOCGameHdrTooltip">Falls aktiviert, wird HDR vor Starten des Spiels auf dem Hauptbildschirm aktiviert.</sys:String>
@@ -752,7 +752,7 @@ Mehr Informationen unter https://playnite.link/cefstartup</sys:String>
     <sys:String x:Key="LOCFavoriteGame">Zu Favoriten hinzufügen</sys:String>
     <sys:String x:Key="LOCRemoveFavoriteGame">Aus Favoriten entfernen</sys:String>
     <sys:String x:Key="LOCHideGame">Dieses Spiel verstecken</sys:String>
-    <sys:String x:Key="LOCUnHideGame">Nicht mehr verstecken</sys:String>
+    <sys:String x:Key="LOCUnHideGame">Nicht mehr ausblenden</sys:String>
     <sys:String x:Key="LOCEnableHdr">HDR-Unterstützung aktivieren</sys:String>
     <sys:String x:Key="LOCDisableHdr">HDR-Unterstützung deaktivieren</sys:String>
     <sys:String x:Key="LOCEditGame">Bearbeiten …</sys:String>
@@ -1151,7 +1151,7 @@ Diese Option funktioniert möglicherweise nicht vollständig mit Plugins, die ei
     <sys:String x:Key="LOCCheckAddonUpdates">Nach Add-on-Aktualisierungen suchen</sys:String>
     <sys:String x:Key="LOCCheckLibraryUpdates">Bibliotheken aktualisieren</sys:String>
     <sys:String x:Key="LOCCheckEmulatedLibraryUpdates">Emulationsordner durchsuchen</sys:String>
-    <sys:String x:Key="LOCStatsIncludeHidden">Versteckte Spiele einbeziehen</sys:String>
+    <sys:String x:Key="LOCStatsIncludeHidden">Ausgeblendete Spiele einbeziehen</sys:String>
     <sys:String x:Key="LOCMenuSetFields">Felder bearbeiten</sys:String>
     <sys:String x:Key="LOCItemSelectionSelectDeselectAll">Alle aus-/abwählen</sys:String>
     <sys:String x:Key="LOCOpen">Öffnen</sys:String>
@@ -1166,11 +1166,11 @@ TAB: Aktion wechseln
 EINGABETASTE: Ausgewählte Aktion aktivieren
 UMSCHALT-EINGABETASTE: Elementmenü öffnen</sys:String>
     <sys:String x:Key="LOCSearchFilterUninstalled">Nicht installierte Spiele einbeziehen</sys:String>
-    <sys:String x:Key="LOCSearchFilterHidden">Versteckte Spiele einbeziehen</sys:String>
+    <sys:String x:Key="LOCSearchFilterHidden">Ausgeblendete Spiele einbeziehen</sys:String>
     <sys:String x:Key="LOCSearchFilterUninstalledIncluded">Nicht installierte Spiele eingeschlossen</sys:String>
     <sys:String x:Key="LOCSearchFilterUninstalledExcluded">Nicht installierte Spiele ausgeschlossen</sys:String>
-    <sys:String x:Key="LOCSearchFilterHiddenIncluded">Versteckte Spiele eingeschlossen</sys:String>
-    <sys:String x:Key="LOCSearchFilterHiddenalledExcluded">Versteckte Spiele ausgeschlossen</sys:String>
+    <sys:String x:Key="LOCSearchFilterHiddenIncluded">Ausgeblendete Spiele eingeschlossen</sys:String>
+    <sys:String x:Key="LOCSearchFilterHiddenalledExcluded">Ausgeblendete Spiele ausgeschlossen</sys:String>
     <sys:String x:Key="LOCGameSearchItemActionPlay">Spielen oder installieren</sys:String>
     <sys:String x:Key="LOCGameSearchItemActionSwitchTo">Details aufrufen</sys:String>
     <sys:String x:Key="LOCGameSearchItemActionOpenMenu">Spielmenü</sys:String>
@@ -1204,7 +1204,7 @@ UMSCHALT-EINGABETASTE: Elementmenü öffnen</sys:String>
     <sys:String x:Key="NameFilterUseFuzzyMatchingTooltip" xml:space="preserve">Falls aktiviert, wird der Namensfilter auf dieselbe Weise mit Spielenamen abgeglichen, wie in der globalen Suche.
 Strenge Übereinstimmung kann im Einzelfall erzwungen werden, indem dem Filter das Zeichen »!« vorangestellt wird.</sys:String>
     <sys:String x:Key="LOCSearchViewGameFieldOptions">Für Spieleergebnisse anzuzeigende Felder:</sys:String>
-    <sys:String x:Key="LOCHiddenStatus">Versteckter Status</sys:String>
+    <sys:String x:Key="LOCHiddenStatus">Ausblendestatus</sys:String>
 
     <sys:String x:Key="LOCBackupCancelled">Datensicherung wurde abgebrochen.</sys:String>
     <sys:String x:Key="LOCBackupFailed">Datensicherung gescheitert.</sys:String>

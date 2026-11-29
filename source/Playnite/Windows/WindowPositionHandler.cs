@@ -6,9 +6,11 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Forms;
+using System.Windows.Interop;
 using System.Windows.Media;
 using Playnite;
 using Playnite.Common;
+using Playnite.Native;
 using Playnite.Settings;
 
 namespace Playnite.Windows
@@ -134,39 +136,37 @@ namespace Playnite.Windows
                 return;
             }
 
+            var dpi = VisualTreeHelper.GetDpi(window);
             MakeSureConfigEntryExists();
             configuration.Positions[windowName].Position = new WindowPosition.Point()
             {
-                X = window.Left,
-                Y = window.Top
+                X = window.Left * dpi.DpiScaleX,
+                Y = window.Top * dpi.DpiScaleY,
             };
         }
 
-        // TODO: this needs complete rework when per display DPI support is enabled in P11.
-        // Stored position must be saved in DPI independent (in 100% scaling) coordinates and relative to active display,
-        // not relative to the whole desktop. Otherwise it gets messy in mixed DPI multi-monitor environments.
         private void ConstrainWindow(int x, int y)
         {
-            var dpi = VisualTreeHelper.GetDpi(window);
             var positioned = false;
             // Make sure that position is part of at least one connected screen
+            // We are positioning using SetWindowPos since that's DPI independent and sane method,
+            // instead of trying to set window left and top through WPF.
             foreach (var monitor in Computer.GetScreens())
             {
-                var xTest = (int)(x * dpi.DpiScaleX);
-                var yTest = (int)(y * dpi.DpiScaleY);
-                if (monitor.WorkingArea.Contains(xTest, yTest))
+                var handle = new WindowInteropHelper(window).Handle;
+                if (monitor.WorkingArea.Contains(x, y))
                 {
-                    window.Left = x;
-                    window.Top = y;
+                    User32.SetWindowPos(handle, IntPtr.Zero, x, y, 0, 0, SWP.NOZORDER | SWP.NOSIZE);
                     positioned = true;
                     break;
                 }
-                else if (monitor.WorkingArea.Contains(xTest + 8, yTest + 8))
+
+                // 8 pixel offset is there for cases where a window is maximized using drag to top of the screen.
+                // Window's position is then, for some reason, set with -8,-8 pixel offset which would make constrain check to fail.
+                var offset = (int)(8 * monitor.Dpi);
+                if (monitor.WorkingArea.Contains(x + offset, y + offset))
                 {
-                    // 8 pixel offset is there for cases where a window is maximized using drag to top of the screen.
-                    // Window's position is then, for some reason, set with -8,-8 pixel offset which would make constrain check to fail.
-                    window.Left = x + 8;
-                    window.Top = y + 8;
+                    User32.SetWindowPos(handle, IntPtr.Zero, x + offset, y + offset, 0, 0, SWP.NOZORDER | SWP.NOSIZE);
                     positioned = true;
                     break;
                 }

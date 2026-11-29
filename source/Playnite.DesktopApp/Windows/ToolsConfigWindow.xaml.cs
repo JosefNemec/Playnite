@@ -16,7 +16,7 @@ namespace Playnite.DesktopApp.Windows
     /// </summary>
     public partial class ToolsConfigWindow : WindowBase
     {
-        public ToolsConfigWindow() : base(nameof(ToolsConfigWindow), true)
+        public ToolsConfigWindow() : base("ToolsConfigWindow_V3", true)
         {
             InitializeComponent();
         }

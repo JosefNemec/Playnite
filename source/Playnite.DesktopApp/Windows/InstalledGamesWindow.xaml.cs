@@ -16,7 +16,7 @@ namespace Playnite.DesktopApp.Windows
     /// </summary>
     public partial class InstalledGamesWindow : WindowBase
     {
-        public InstalledGamesWindow() : base(nameof(InstalledGamesWindow), true)
+        public InstalledGamesWindow() : base("InstalledGamesWindow_V3", true)
         {
             InitializeComponent();
         }

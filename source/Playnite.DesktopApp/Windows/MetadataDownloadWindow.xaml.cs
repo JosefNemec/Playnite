@@ -16,7 +16,7 @@ namespace Playnite.DesktopApp.Windows
     /// </summary>
     public partial class MetadataDownloadWindow : WindowBase
     {
-        public MetadataDownloadWindow() : base(nameof(MetadataDownloadWindow), true)
+        public MetadataDownloadWindow() : base("MetadataDownloadWindow_V3", true)
         {
             InitializeComponent();
         }

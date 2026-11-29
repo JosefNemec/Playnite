@@ -16,7 +16,7 @@ namespace Playnite.DesktopApp.Windows
     /// </summary>
     public partial class EmulatorImportWindow : WindowBase
     {
-        public EmulatorImportWindow() : base("EmulatorImportWindow_V2")
+        public EmulatorImportWindow() : base("EmulatorImportWindow_V3")
         {
             InitializeComponent();
         }
