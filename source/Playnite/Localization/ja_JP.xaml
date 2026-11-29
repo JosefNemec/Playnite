@@ -128,7 +128,7 @@
     <sys:String x:Key="LOCPlayCountLabel">プレイ回数</sys:String>
     <sys:String x:Key="LOCInstallSizeLabel">インストールサイズ</sys:String>
     <sys:String x:Key="LOCFolderLabel">フォルダ</sys:String>
-    <sys:String x:Key="LOCNotesLabel">備考</sys:String>
+    <sys:String x:Key="LOCNotesLabel">メモ</sys:String>
     <sys:String x:Key="LOCAddedLabel">追加日</sys:String>
     <sys:String x:Key="LOCDateAddedLabel">追加日</sys:String>
     <sys:String x:Key="LOCModifiedLabel">変更日</sys:String>
