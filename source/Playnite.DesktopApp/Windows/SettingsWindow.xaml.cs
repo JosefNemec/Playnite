@@ -24,12 +24,12 @@ namespace Playnite.DesktopApp.Windows
     {
         private WindowPositionHandler positionManager;
 
-        public SettingsWindow() : base(nameof(SettingsWindow), true)
+        public SettingsWindow() : base("SettingsWindow_V3", true)
         {
             InitializeComponent();
             if (PlayniteApplication.Current.AppSettings != null)
             {
-                positionManager = new WindowPositionHandler(this, "SettingsWindow", PlayniteApplication.Current.AppSettings.WindowPositions);
+                positionManager = new WindowPositionHandler(this, "SettingsWindow_V3", PlayniteApplication.Current.AppSettings.WindowPositions);
             }
         }
     }

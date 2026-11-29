@@ -22,7 +22,7 @@ namespace Playnite.DesktopApp.Windows
     /// </summary>
     public partial class LibraryIntegrationsWindow : WindowBase
     {
-        public LibraryIntegrationsWindow() : base("LibraryIntegrationsWindow_V2")
+        public LibraryIntegrationsWindow() : base("LibraryIntegrationsWindow_V3")
         {
             InitializeComponent();
         }

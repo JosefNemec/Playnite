@@ -42,6 +42,7 @@ namespace Playnite.Common
         public string DeviceName { get; private set; }
         public System.Drawing.Rectangle Bounds { get; private set; }
         public int BitsPerPixel { get; private set; }
+        public double Dpi { get; private set; } = 1;
 
         public ComputerScreen()
         {
@@ -54,6 +55,7 @@ namespace Playnite.Common
             DeviceName = screen.DeviceFriendlyName();
             Bounds = screen.Bounds;
             BitsPerPixel = screen.BitsPerPixel;
+            Dpi = Computer.GetScreenDpi(screen);
         }
     }
 
@@ -470,6 +472,19 @@ namespace Playnite.Common
             }
 
             return false;
+        }
+
+        public static double GetScreenDpi(Screen screen)
+        {
+            var point = new POINT(screen.Bounds.Left + 1, screen.Bounds.Top + 1);
+            var monitorHandle = User32.MonitorFromPoint(point, MonitorOptions.MONITOR_DEFAULTTONULL);
+            if (monitorHandle == IntPtr.Zero)
+                return 1d;
+
+            if (User32.GetDpiForMonitor(monitorHandle, DpiType.Effective, out var dpiX, out _) == 0)
+                return dpiX / 96f;
+
+            return 1d;
         }
     }
 }
