@@ -42,7 +42,7 @@ namespace Playnite.Emulators
             {
                 if (db.TableExists("DatGame"))
                 {
-                    return db.Load<DatGame>($"WHERE UPPER({nameof(DatGame.RomCrc)}) = '{checksum.ToUpper().Replace("'", "''")}'");
+                    return db.Load<DatGame>($"WHERE UPPER({nameof(DatGame.RomCrc)}) = '{checksum.ToUpperInvariant().Replace("'", "''")}'");
                 }
                 else
                 {
@@ -54,7 +54,7 @@ namespace Playnite.Emulators
             {
                 if (db.TableExists("DatGame"))
                 {
-                    return db.Load<DatGame>($"WHERE UPPER({nameof(DatGame.Serial)}) = '{serial.ToUpper().Replace("'", "''")}'");
+                    return db.Load<DatGame>($"WHERE UPPER({nameof(DatGame.Serial)}) = '{serial.ToUpperInvariant().Replace("'", "''")}'");
                 }
                 else
                 {
@@ -66,7 +66,7 @@ namespace Playnite.Emulators
             {
                 if (db.TableExists("DatGame"))
                 {
-                    return db.Load<DatGame>($"WHERE UPPER({nameof(DatGame.RomName)}) = '{romName.ToUpper().Replace("'", "''")}'");
+                    return db.Load<DatGame>($"WHERE UPPER({nameof(DatGame.RomName)}) = '{romName.ToUpperInvariant().Replace("'", "''")}'");
                 }
                 else
                 {
@@ -78,7 +78,7 @@ namespace Playnite.Emulators
             {
                 if (db.TableExists("DatGame"))
                 {
-                    return db.Load<DatGame>($"WHERE INSTR(UPPER({nameof(DatGame.RomName)}), '{romNamePart.ToUpper().Replace("'", "''")}') > 0");
+                    return db.Load<DatGame>($"WHERE INSTR(UPPER({nameof(DatGame.RomName)}), '{romNamePart.ToUpperInvariant().Replace("'", "''")}') > 0");
                 }
                 else
                 {
