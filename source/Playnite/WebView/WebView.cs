@@ -25,6 +25,7 @@ namespace Playnite.WebView
         public event EventHandler NavigationChanged;
         public event EventHandler<WebViewLoadingChangedEventArgs> LoadingChanged;
         public Window WindowHost => window;
+        public bool IsDisposed { get; set; }
 
         public WebView(WebViewSettings settings, bool useCompositionRenderer = false)
         {
@@ -70,6 +71,9 @@ namespace Playnite.WebView
                 loadCompleteEvent.Set();
             }
 
+            if (IsDisposed)
+                return;
+
             LoadingChanged?.Invoke(this, new WebViewLoadingChangedEventArgs { IsLoading = e.IsLoading });
             NavigationChanged?.Invoke(this, new EventArgs());
         }
@@ -89,6 +93,7 @@ namespace Playnite.WebView
 
         public void Dispose()
         {
+            IsDisposed = true;
             window.Browser.LoadingStateChanged -= Browser_LoadingStateChanged;
             window.Browser.TitleChanged -= Browser_TitleChanged;
             window.Browser.IsBrowserInitializedChanged -= Browser_IsBrowserInitializedChanged;
