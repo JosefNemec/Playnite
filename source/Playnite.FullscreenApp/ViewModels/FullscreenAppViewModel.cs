@@ -934,7 +934,6 @@ namespace Playnite.FullscreenApp.ViewModels
                 screen = screens[0];
             }
 
-            var focusedElem = Keyboard.FocusedElement;
             var dpi = VisualTreeHelper.GetDpi(Window.Window);
 
             if (App.CmdLine.FullscreenHeight > 0 && App.CmdLine.FullscreenWidth > 0)
@@ -961,7 +960,7 @@ namespace Playnite.FullscreenApp.ViewModels
                     screen.Bounds.Y,
                     screen.Bounds.Width,
                     screen.Bounds.Height,
-                    SWP.NOZORDER);
+                    SWP.NOZORDER | SWP.NOACTIVATE);
 
                 dpi = VisualTreeHelper.GetDpi(Window.Window);
                 Logger.Info($"Render screen: {screen.DeviceName}, {screen.Primary}, {screen.Bounds.Width}x{screen.Bounds.Height}, {dpi.DpiScaleX}x{dpi.DpiScaleY}dpi");
@@ -980,10 +979,6 @@ namespace Playnite.FullscreenApp.ViewModels
                     WindowTop = (screen.Bounds.Y / dpi.DpiScaleY) + ((screen.Bounds.Height / dpi.DpiScaleY - WindowHeight) / 2);
                 }
             }
-
-            // We need to refocus the element here since for some reason changing window position
-            // also gives focus to the window. Which breaks focus when changing target display from settings menu.
-            focusedElem?.Focus();
         }
 
         protected void InitializeView()
