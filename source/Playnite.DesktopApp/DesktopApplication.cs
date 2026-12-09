@@ -280,10 +280,15 @@ namespace Playnite.DesktopApp
                     AppSettings.DisabledPlugins = settings.DisabledPlugins;
                 }
 
+                var backupDir = Path.Combine(PlaynitePaths.ConfigRootPath, "Backup");
+                var appDataDir = Environment.ExpandEnvironmentVariables("%AppData%");
+                if (backupDir.StartsWith(appDataDir, StringComparison.OrdinalIgnoreCase))
+                    backupDir = backupDir.Replace(appDataDir, "%AppData%", StringComparison.OrdinalIgnoreCase);
+
                 AppSettings.AutoBackupEnabled = true;
                 AppSettings.LastAutoBackup = DateTime.Now.AddDays(1); // Postpone first backup to not interrupt initial user experience
                 AppSettings.RotatingBackups = 3;
-                AppSettings.AutoBackupDir = Path.Combine(PlaynitePaths.ConfigRootPath, "Backup");
+                AppSettings.AutoBackupDir = backupDir;
                 AppSettings.AutoBackupFrequency = AutoBackupFrequency.OnceADay;
                 AppSettings.AutoBackupIncludeExtensions = false;
                 AppSettings.AutoBackupIncludeExtensionsData = false;

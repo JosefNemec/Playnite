@@ -5,5 +5,5 @@ Profiles:
   - Name: Default
     StartupArguments: '-f -g "{ImagePath}"'
     Platforms: [nintendo_switch]
-    ImageExtensions: [nso, nro, nca, xci, nsp]
+    ImageExtensions: [nso, nro, nca, xci, xcz, nsp, nsz]
     StartupExecutable: ^eden\.exe$

@@ -246,6 +246,11 @@ namespace Playnite.SDK
         /// Gets window host for the web view. Doesn't apply to off-screen views.
         /// </summary>
         Window WindowHost { get; }
+
+        /// <summary>
+        /// Gets a value indicating whether a web view was disposed.
+        /// </summary>
+        bool IsDisposed { get; }
     }
 
     /// <summary>

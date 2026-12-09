@@ -73,5 +73,23 @@ namespace Playnite.Tests
                 StringAssert.AreEqualIgnoringCase(backupOptions.OutputFile, backups[3]);
             }
         }
+
+        [Test]
+        public void FolderCreationTest()
+        {
+            using var temp = TempDirectory.Create();
+            using var temp2 = TempDirectory.Create();
+
+            var backupDir = Path.Combine(temp2.TempPath, "test");
+            var settings = new PlayniteSettings
+            {
+                AutoBackupDir = backupDir,
+            };
+
+            var backupOptions = Backup.GetAutoBackupOptions(settings, temp.TempPath, Path.Combine(temp.TempPath, "lib"));
+            Backup.BackupData(backupOptions, CancellationToken.None);
+            var backups = Directory.GetFiles(backupDir);
+            Assert.AreEqual(1, backups.Length);
+        }
     }
 }

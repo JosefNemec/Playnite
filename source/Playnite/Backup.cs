@@ -87,7 +87,8 @@ namespace Playnite
                 options.BackupItems = new List<BackupDataItem>();
             }
 
-            FileSystem.DeleteFile(options.OutputFile);
+            options.OutputFile = Environment.ExpandEnvironmentVariables(options.OutputFile);
+            FileSystem.PrepareSaveFile(options.OutputFile);
             using (var zipFile = new FileStream(options.OutputFile, FileMode.Create))
             using (var archive = new ZipArchive(zipFile, ZipArchiveMode.Create))
             {
