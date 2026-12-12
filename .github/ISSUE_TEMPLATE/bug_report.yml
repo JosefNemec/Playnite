@@ -12,7 +12,7 @@ body:
         - Check list of known issues https://github.com/JosefNemec/Playnite/wiki/Known-Issues
         
         **Integration issues**
-        If an issue is related to library integrations, use separate [extensions repository](https://github.com/JosefNemec/PlayniteExtensions) to file a report.
+        If an issue is related to library integrations, use separate [extensions repository](https://codeberg.org/CrowIsTaken/PlayniteExtensions) to file a report.
   - type: textarea
     attributes:
       label: Bug Description
