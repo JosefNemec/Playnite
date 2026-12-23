@@ -51,7 +51,6 @@ Playnite.SDK.dll
 Polly.dll
 Prism.dll
 Prism.Wpf.dll
-protobuf-net.dll
 SDL2.dll
 SDL2_mixer.dll
 SharpCompress.dll
@@ -216,7 +215,6 @@ Playnite.SDK.xml
 Polly.xml
 Prism.xml
 Prism.Wpf.xml
-protobuf-net.xml
 SDL2.xml
 SDL2_mixer.xml
 SharpCompress.xml
