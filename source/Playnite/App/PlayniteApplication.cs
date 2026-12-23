@@ -539,7 +539,7 @@ namespace Playnite
                 // This started happening after the infamous 2026 January Win 11 update, Smart App Control is agersively blocking unsigned files from loading.
                 // Based on crash reports, this usually happens to SDL's and CefSharp's dlls, also random plugins.
                 // 0x800711C7 is actually not set in HResult, it's in exception message and replaced by .NET to generic 0x80131524
-                if ((exception is FileLoadException or DllNotFoundException && exception.Message.Contains("0x800711C7")))
+                if (exception.Message.Contains("0x800711C7"))
                 {
                     Dialogs.ShowErrorMessage("Failed to load dependencies needed for Playnite to continue operating properly.\n\nThis is usually caused by Windows Smart App Control blocking dlls in Playnite's install folder.");
                     Process.GetCurrentProcess().Kill();
@@ -725,11 +725,15 @@ namespace Playnite
 
             foreach (var fail in Extensions.FailedExtensions)
             {
+                var errorMessage = ResourceProvider.GetString(LOC.SpecificExtensionLoadError);
+                if (fail.error == AddonLoadError.SDKVersion)
+                    errorMessage = ResourceProvider.GetString(LOC.SpecificExtensionLoadSDKError);
+                else if (fail.error == AddonLoadError.SAC)
+                    errorMessage = ResourceProvider.GetString(LOC.SpecificExtensionSACLoadError);
+
                 Notifications.Add(new NotificationMessage(
                     fail.manifest.DirectoryPath,
-                    fail.error == AddonLoadError.SDKVersion ?
-                        ResourceProvider.GetString(LOC.SpecificExtensionLoadSDKError).Format(fail.manifest.Name) :
-                        ResourceProvider.GetString(LOC.SpecificExtensionLoadError).Format(fail.manifest.Name),
+                    errorMessage.Format(fail.manifest.Name),
                     NotificationType.Error));
             }
 

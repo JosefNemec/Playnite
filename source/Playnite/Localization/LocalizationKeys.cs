@@ -3074,6 +3074,10 @@ namespace Playnite
         /// </summary>
         public const string SpecificExtensionLoadError = "LOCSpecificExtensionLoadError";
         /// <summary>
+        /// Extension "{0}" failed to load properly because Windows Smart App Control blocked it from loading.
+        /// </summary>
+        public const string SpecificExtensionSACLoadError = "LOCSpecificExtensionSACLoadError";
+        /// <summary>
         /// Can't load "{0}" extension, current Playnite version is not supported.
         /// </summary>
         public const string SpecificExtensionLoadSDKError = "LOCSpecificExtensionLoadSDKError";
