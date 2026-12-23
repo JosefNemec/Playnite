@@ -52,11 +52,12 @@
                     <GridViewColumn Header="{DynamicResource LOCNameLabel}">
                         <GridViewColumn.CellTemplate>
                             <DataTemplate>
-                                <StackPanel Orientation="Horizontal">
-                                    <Image Source="{Binding IconSource, Mode=OneWay}"
+                                <DockPanel>
+                                    <Image Source="{Binding IconSource, Mode=OneWay}" DockPanel.Dock="Left"
                                             RenderOptions.BitmapScalingMode="HighQuality" Width="18"/>
-                                    <TextBlock Text="{Binding Item.Name, Mode=OneWay}" Margin="5,0,0,0" />
-                                </StackPanel>
+                                    <TextBox Text="{Binding Item.Name, Mode=TwoWay}"
+                                             VerticalAlignment="Center " Margin="5,0,0,0" DockPanel.Dock="Left" />
+                                </DockPanel>
                             </DataTemplate>
                         </GridViewColumn.CellTemplate>
                     </GridViewColumn>

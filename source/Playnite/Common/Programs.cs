@@ -68,6 +68,7 @@ namespace Playnite.Common
             "crashhandler",
             "crashreport",
             "helper",
+            "dxcfg",
         };
 
         private static ILogger logger = LogManager.GetLogger();
