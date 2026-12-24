@@ -822,6 +822,7 @@ Rohkem teavet lehel https://playnite.link/cefstartup</sys:String>
     <sys:String x:Key="LOCGeneralExtensionPackageError">Laiendus pole õigesti pakitud.</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">Teema pole õigesti pakitud.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">Laienduse &quot;{0}&quot; laadimine ebaõnnestus.</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError"></sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">Ei saa laadida laiendust &quot;{0}&quot;, see ei toeta praegust Playnite'i versiooni.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">Teema &quot;{0}&quot; laadimine ebaõnnestus.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError">Ei saa laadida teemat &quot;{0}&quot;, see ei toeta praegust Playnite'i versiooni.</sys:String>

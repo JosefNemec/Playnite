@@ -834,6 +834,8 @@
     <sys:String x:Key="LOCGeneralExtensionPackageError">Расширение упаковано неправильно.</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">Тема не упакована должным образом.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">Не удалось загрузить должным образом расширение &quot;{0}&quot;.</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError">Не удалось корректно загрузить расширение &quot;{0}&quot;, так как его заблокировала функция Windows Smart App Control (Интеллектуальное управление приложениями).
+</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">Невозможно загрузить расширение &quot;{0}&quot;, текущая версия Playnite не поддерживается.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">Не удалось загрузить должным образом тему &quot;{0}&quot;.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError">Невозможно загрузить тему &quot;{0}&quot;, текущая версия Playnite не поддерживается.</sys:String>

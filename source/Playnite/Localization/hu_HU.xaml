@@ -829,6 +829,7 @@ Több információt a https://playnite.link/cefstartup oldalon találsz.</sys:St
     <sys:String x:Key="LOCGeneralExtensionPackageError">A bővítmény helytelenül csomagolt.</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">A téma helytelenül csomagolt.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">{0} bővítményt nem sikerült betölteni.</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError"></sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">{0} bővítmény betöltése nem sikerült, a Playnite verziója nem támogatott.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">{0} témát nem sikerült betölteni.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError">{0} téma betöltése nem sikerült, a Playnite verziója nem támogatott.</sys:String>

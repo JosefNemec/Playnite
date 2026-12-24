@@ -811,6 +811,7 @@ Lisää oheinen tunniste raporttiisi:</sys:String>
     <sys:String x:Key="LOCGeneralExtensionPackageError">Laajennusta ei ole paketoitu oikein.</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">Teemaa ei ole paketoitu oikein.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">Laajennuksen &quot;{0}&quot; oikein lataaminen epäonnistui.</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError"></sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError"></sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">Teeman &quot;{0}&quot; oikein lataaminen epäonnistui.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError"></sys:String>

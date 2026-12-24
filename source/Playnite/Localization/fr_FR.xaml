@@ -823,6 +823,7 @@ Plus d'informations sur https://playnite.link/cefstartup</sys:String>
     <sys:String x:Key="LOCGeneralExtensionPackageError">L'extension n'a pas été archivée correctement.</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">Le thème n'a pas été archivé correctement.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">L'extension &quot;{0}&quot; ne s'est pas chargée correctement.</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError"></sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">L'extension &quot;{0}&quot; n'est pas supportée par cette version de Playnite et ne peut pas être chargée.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">Le thème &quot;{0}&quot; ne s'est pas chargé correctement.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError">Le thème &quot;{0}&quot; n'est pas supporté par cette version de Playnite et ne peut pas être chargé.</sys:String>

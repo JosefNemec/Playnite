@@ -831,6 +831,7 @@
     <sys:String x:Key="LOCGeneralExtensionPackageError">Разширението не е пакетирано правилно.</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">Темата не е пакетирана правилно.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">Разширение &quot;{0}&quot; не успя да се зареди правилно.</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError"></sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">Не може да се зареди &quot;{0}&quot; разширение, текущата версия на Playnite не се поддържа.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">Тема &quot;{0}&quot; не успя да се зареди правилно.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError">Не може да се зареди &quot;{0}&quot; тема, текущата версия на Playnite не се поддържа.</sys:String>

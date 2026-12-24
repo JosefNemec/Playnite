@@ -11,34 +11,40 @@
     <sys:String x:Key="LOCAditionalFilters">Επιπρόσθετα φίλτρα</sys:String>
     <sys:String x:Key="LOCFilters">Φίλτρα</sys:String>
     <sys:String x:Key="LOCFilter">Φιλτράρισμα</sys:String>
-    <sys:String x:Key="LOCInvalidDataTitle">Μη Έγκυρα Δεδομένα</sys:String>
-    <sys:String x:Key="LOCSaveChangesAskTitle">Αποθήκευση Αλλαγών?</sys:String>
+    <sys:String x:Key="LOCInvalidDataTitle">Μη έγκυρα δεδομένα</sys:String>
+    <sys:String x:Key="LOCSaveChangesAskTitle">Αποθήκευση αλλαγών;</sys:String>
     <sys:String x:Key="LOCAboutHomePageLink">Ιστοσελίδα www.playnite.link</sys:String>
     <sys:String x:Key="LOCAboutSourceLink">Πηγαίος Κώδικας στο GitHub</sys:String>
-    <sys:String x:Key="LOCAboutCreateDiagButton">Δημιουργία diag. πακέτου</sys:String>
-    <sys:String x:Key="LOCAboutSendDiagButton">Αποστολή διαγνωστικών δεδομένων</sys:String>
+    <sys:String x:Key="LOCAboutCreateDiagButton">Δημιουργία διαγν. πακέτου</sys:String>
+    <sys:String x:Key="LOCAboutSendDiagButton">Αποστολή διαγν. πληροφοριών</sys:String>
     <sys:String x:Key="LOCAboutWindowTitle">Σχετικά με το Playnite</sys:String>
     <sys:String x:Key="LOCAboutAuthor">Φτιάχτηκε από τον Josef Němec</sys:String>
-    <sys:String x:Key="LOCCategoryWindowTitle">Αντιστοίχιση κατηγορίας</sys:String>
+    <sys:String x:Key="LOCCategoryWindowTitle">Κατηγοριοποίηση</sys:String>
     <sys:String x:Key="LOCCategorySetButton">Ορισμός Κατηγοριών</sys:String>
     <sys:String x:Key="LOCCategoryAddCatButton">Προσθήκη Κατηγορίας</sys:String>
-    <sys:String x:Key="LOCCategoryTooltip" xml:space="preserve">Επιλεγμένο - Αντιστοίχιση κατηγορίας
-Μη επιλεγμένο - Κατάργηση κατηγορίας
-Απροσδιόριστο - Καμία αλλαγή (σε επεξεργασία πολλών παιχνιδιών)</sys:String>
+    <sys:String x:Key="LOCCategoryTooltip" xml:space="preserve">Επιλεγμένο - Ορισμός κατηγορίας
+Μη επιλεγμένο - Αφαίρεση κατηγορίας
+Απροσδιόριστο - Καμία αλλαγή (κατά την επεξεργασία πολλαπλών παιχνιδιών)</sys:String>
     <sys:String x:Key="LOCNoCategory">Χωρίς Κατηγορία</sys:String>
     <sys:String x:Key="LOCNoPlatform">Χωρίς Πλατφόρμα</sys:String>
-    <sys:String x:Key="LOCCrashWindowTitle"></sys:String>
-    <sys:String x:Key="LOCCrashDescription" xml:space="preserve"></sys:String>
-    <sys:String x:Key="LOCExtCrashDescription" xml:space="preserve">Η επέκταση &quot;{0}&quot; προκάλεσε ένα μη ανακτήσιμο σφάλμα.
+    <sys:String x:Key="LOCCrashWindowTitle">Παρουσιάστηκε ένα μη ανακτήσιμο σφάλμα</sys:String>
+    <sys:String x:Key="LOCCrashDescription" xml:space="preserve">Περιγράψτε εν συντομία τις ενέργειες που πραγματοποιήσατε πριν από το σφάλμα και, στη συνέχεια, στείλτε τις διαγνωστικές πληροφορίες.
 
-Συνιστούμε να αποθηκεύσετε το αρχείο καταγραφής και να αναφέρετε το ζήτημα στον προγραμματιστή της επέκτασης. Εάν το ζήτημα συνεχίσει να εμφανίζεται, απενεργοποιήστε την επέκταση.</sys:String>
+Εναλλακτικά, μπορείτε να κάνετε κλικ στο κουμπί «Αναφορά σφάλματος» για να δημιουργήσετε ένα νέο ζήτημα (issue) στο GitHub και να αναφέρετε το σφάλμα χειροκίνητα.
+
+Σας ευχαριστούμε για τη βοήθειά σας.</sys:String>
+    <sys:String x:Key="LOCExtCrashDescription" xml:space="preserve">Η επέκταση «{0}» προκάλεσε ένα μη ανακτήσιμο σφάλμα.
+
+Σας συνιστούμε να αποθηκεύσετε το αρχείο καταγραφής και να αναφέρετε το πρόβλημα στον δημιουργό της επέκτασης. Εάν το πρόβλημα συνεχίσει να εμφανίζεται, απενεργοποιήστε την επέκταση.</sys:String>
     <sys:String x:Key="LOCExtCrashDescriptionFS" xml:space="preserve">Η επέκταση &quot;{0}&quot; προκάλεσε ένα μη ανακτήσιμο σφάλμα.
 
 Συνιστούμε να αναφέρετε το ζήτημα στον προγραμματιστή της επέκτασης. Εάν το ζήτημα συνεχίσει να εμφανίζεται, απενεργοποιήστε την επέκταση.</sys:String>
     <sys:String x:Key="LOCExtCrashDescriptionUknown" xml:space="preserve">Μια άγνωστη επέκταση ή ένα θέμα προκάλεσε ένα μη ανακτήσιμο σφάλμα.
 
 Συνιστούμε να απενεργοποιήσετε τα πρόσθετα τρίτων, να απομονώσετε το προβληματικό πρόσθετο  και να αναφέρετε το θέμα στον προγραμματιστή του.</sys:String>
-    <sys:String x:Key="LOCCrashDescriptionFullscreen" xml:space="preserve"></sys:String>
+    <sys:String x:Key="LOCCrashDescriptionFullscreen" xml:space="preserve">Παρουσιάστηκε ένα μη ανακτήσιμο σφάλμα.
+
+Εάν θέλετε να μας βοηθήσετε να διορθώσουμε αυτό το πρόβλημα, στείλτε τις διαγνωστικές πληροφορίες. Σας ευχαριστούμε.</sys:String>
     <sys:String x:Key="LOCCrashDisableExtension">Απενεργοποίηση επεκτάσεων</sys:String>
     <sys:String x:Key="LOCCrashSaveLog">Αποθήκευση αρχείου καταγραφής</sys:String>
     <sys:String x:Key="LOCCrashSendDiag">Αποστολή διαγράμματος πληροφοριών</sys:String>
@@ -49,7 +55,7 @@
     <sys:String x:Key="LOCCrashClosePlaynite">Έξοδος απ'το Playnite</sys:String>
     <sys:String x:Key="LOCCrashUserActionsDescription">Ενέργειες που πάρθηκαν πριν το σφάλμα (στα Αγγλικά)</sys:String>
     <sys:String x:Key="LOCLibraryManager">Διαχείριση Συλλογής</sys:String>
-    <sys:String x:Key="LOCGameRemoveAskTitle">Κατάργηση Παιχνιδιών?</sys:String>
+    <sys:String x:Key="LOCGameRemoveAskTitle">Αφαίρεση παιχνιδιού/ών;</sys:String>
     <sys:String x:Key="LOCGameRemoveRunningError">Δεν είναι δυνατή η αφαίρεση - Το παιχνίδι ή το πρόγραμμα εγκατάστασης εκτελείται.</sys:String>
     <sys:String x:Key="LOCGameUninstallRunningError">Δεν είναι δυνατή η απεγκατάσταση - Το παιχνίδι εκτελείται.</sys:String>
     <sys:String x:Key="LOCGameRemoveAskMessage" xml:space="preserve">Είστε βέβαιοι ότι θέλετε να αφαιρέσετε το {0};</sys:String>
@@ -265,7 +271,7 @@
     <sys:String x:Key="LOCSettingsDefaulCoverSource">Το εξώφυλλο παιχνιδιού δεν έχει πηγή</sys:String>
     <sys:String x:Key="LOCSettingsDefaulBackgroundSource">Το φόντο παιχνιδιού δεν έχει πηγή</sys:String>
     <sys:String x:Key="LOCSettingsIndentGameDetails">Κάθετη απόσταση των λεπτομερειών παιχνιδιού</sys:String>
-    <sys:String x:Key="LOCSettingsPropertiesPanelWidth"></sys:String>
+    <sys:String x:Key="LOCSettingsPropertiesPanelWidth">Πλάτος πλαισίου ιδιοτήτων</sys:String>
     <sys:String x:Key="LOCSettingsGridViewDetailsPosition">Θέση λεπτομερειών Προβολής πλακιδίων</sys:String>
     <sys:String x:Key="LOCSettingsDetailsGameListPosition">Θέση λίστας παιχνιδιών στην Προβολή παιχνιδιών</sys:String>
     <sys:String x:Key="LOCSettingsDrawPanelSeparators">Εμφάνιση διαχωριστικού μεταξύ των πινάκων</sys:String>
@@ -821,6 +827,7 @@
     <sys:String x:Key="LOCGeneralExtensionPackageError">Η επέκταση δεν τακτοποιήθηκε σωστά.</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">Το θέμα δεν τακτοποιήθηκε σωστά.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">Η επέκταση &quot;{0}&quot; απέτυχε να φορτώσει σωστά.</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError"></sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">Η επέκταση «{0}» δεν μπορεί να φορτώσει, η τρέχουσα έκδοση Playnite δεν υποστηρίζεται.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">Το θέμα &quot;{0}&quot; απέτυχε να φορτώσει σωστά.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError">Το θέμα «{0}» δεν μπορεί να φορτώσει, η τρέχουσα έκδοση Playnite δεν υποστηρίζεται.</sys:String>
@@ -1017,7 +1024,7 @@
     <sys:String x:Key="LOCSettingsPrimaryControllerOnly">Κύριο χειριστήριο μόνο</sys:String>
     <sys:String x:Key="LOCSettingsPrimaryControllerOnlyDescription">Αποδοχή εισόδων από τον πρωτεύον χειριστήριο μόνο όταν είναι ενεργοποιημένο.</sys:String>
     <sys:String x:Key="LOCSettingsRefocusOnGuidButton">Το κουμπί οδηγού να ανοίγει το Playnite</sys:String>
-    <sys:String x:Key="LOCSettingsRefocusOnGuidButtonOnlyWhenNoGame"></sys:String>
+    <sys:String x:Key="LOCSettingsRefocusOnGuidButtonOnlyWhenNoGame">Εστίαση μόνο εάν δεν εκτελείται κανένα παιχνίδι</sys:String>
     <sys:String x:Key="LOCSettingsInterfaceVolume">Ένταση ήχου διεπαφής</sys:String>
     <sys:String x:Key="LOCSettingsMusiVolume">Ένταση ήχου φόντου</sys:String>
     <sys:String x:Key="LOCSettingsMuteBackground">Σίγαση όταν βρίσκεστε στο παρασκήνιο</sys:String>
@@ -1255,13 +1262,13 @@ SHIFT-ENTER: άνοιγμα μενού στοιχείων</sys:String>
     <sys:String x:Key="LOCNoControllersDetected">Δεν εντοπίστηκαν χειριστήρια</sys:String>
     <sys:String x:Key="LOCDefaultWebImageSource">Προεπιλεγμένη Πηγή</sys:String>
     <sys:String x:Key="LOCWebImageDownloadError">Η αναζήτηση εικόνων στον ιστό απέτυχε. Αυτό μπορεί να συμβεί για διάφορους λόγους. Δείτε τον παρακάτω σύνδεσμο για περισσότερες λεπτομέρειες και συμβουλές αντιμετώπισης προβλημάτων.</sys:String>
-    <sys:String x:Key="LOCGuideButtonFullscreenSwitch"></sys:String>
-    <sys:String x:Key="LOCGameListNavigationSpeed"></sys:String>
-    <sys:String x:Key="LOCGameDataUpdateSaveError"></sys:String>
-    <sys:String x:Key="LOCLibraryDataRemovalNotFound"></sys:String>
-    <sys:String x:Key="LOCFiltersClearOnStartup"></sys:String>
-    <sys:String x:Key="LOCFullscreenSettingsDesktopNotif"></sys:String>
-    <sys:String x:Key="LOCSettingsLnkImportMode"></sys:String>
-    <sys:String x:Key="LOCSettingsLnkImportModeDirect"></sys:String>
-    <sys:String x:Key="LOCSettingsLnkImportModeTarget"></sys:String>
+    <sys:String x:Key="LOCGuideButtonFullscreenSwitch">Το κουμπί Guide μεταβαίνει στη λειτουργία πλήρους οθόνης</sys:String>
+    <sys:String x:Key="LOCGameListNavigationSpeed">Ταχύτητα περιήγησης στη λίστα παιχνιδιών</sys:String>
+    <sys:String x:Key="LOCGameDataUpdateSaveError">Αποτυχία ενημέρωσης δεδομένων παιχνιδιού. Η αρχική κατάσταση του παιχνιδιού δεν βρέθηκε στη βιβλιοθήκη, φαίνεται ότι το παιχνίδι έχει αφαιρεθεί.</sys:String>
+    <sys:String x:Key="LOCLibraryDataRemovalNotFound">Δεν είναι δυνατή η αφαίρεση του στοιχείου της βιβλιοθήκης. Το στοιχείο δεν βρέθηκε στη βιβλιοθήκη.</sys:String>
+    <sys:String x:Key="LOCFiltersClearOnStartup">Εκκαθάριση φίλτρων κατά την εκκίνηση</sys:String>
+    <sys:String x:Key="LOCFullscreenSettingsDesktopNotif">Οι ρυθμίσεις που αφορούν αποκλειστικά τη λειτουργία πλήρους οθόνης βρίσκονται στο μενού ρυθμίσεων μέσα από την ίδια τη λειτουργία πλήρους οθόνης.</sys:String>
+    <sys:String x:Key="LOCSettingsLnkImportMode">Λειτουργία εισαγωγής αρχείων συντόμευσης .lnk:</sys:String>
+    <sys:String x:Key="LOCSettingsLnkImportModeDirect">Εισαγωγή του ίδιου του αρχείου .lnk</sys:String>
+    <sys:String x:Key="LOCSettingsLnkImportModeTarget">Ρυθμίσεις εισαγωγής .lnk</sys:String>
 </ResourceDictionary>

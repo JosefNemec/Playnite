@@ -823,6 +823,7 @@
     <sys:String x:Key="LOCGeneralExtensionPackageError">Екстензија није правилно упакована.</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">Тема није правилно упакована.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">Неуспешно учитавање екстензије &quot;{0}.&quot;</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError"></sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">Неуспешно учитавање &quot;{0}&quot; екстензије,  тренутна верзија апликације није подржана.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">Неуспешно учитавање теме &quot;{0}.&quot;</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError">Неуспешно учитавање &quot;{0}&quot; теме,  тренутна верзија апликације није подржана.</sys:String>

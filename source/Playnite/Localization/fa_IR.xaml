@@ -828,6 +828,7 @@
     <sys:String x:Key="LOCGeneralExtensionPackageError">افزونه به درستی بسته‌بندی نشده است.</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">زمینه به درستی بسته‌بندی نشده است.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">افزونهٔ «{0}» به درستی بار نشد.</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError"></sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">نمی‌توان افزونهٔ «{0}» را بار کرد، نسخهٔ کنونی Playnite پشتیبانی نمی‌شود.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">ناکامی در درست بار کردن زمینهٔ «{0}».</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError">نمی‌توان زمینهٔ «{0}» را بار کرد، نسخهٔ کنونی Playnite پشتیبانی نمی‌شود.</sys:String>

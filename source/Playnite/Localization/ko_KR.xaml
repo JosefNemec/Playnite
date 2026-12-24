@@ -824,6 +824,7 @@
     <sys:String x:Key="LOCGeneralExtensionPackageError">올바른 확장 프로그램 패키지가 아닙니다.</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">올바른 테마 패키지가 아닙니다.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">&quot;{0}&quot; 확장 프로그램을 제대로 불러오지 못했습니다.</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError"></sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">{0} 확장 프로그램을 로드할 수 없습니다. 현재 Playnite 버전에서 지원되지 않습니다.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">&quot;{0}&quot; 테마를 제대로 불러오지 못했습니다.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError">{0} 테마를 로드할 수 없습니다. 현재 Playnite 버전에서 지원되지 않습니다.</sys:String>

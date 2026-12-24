@@ -795,6 +795,7 @@
     <sys:String x:Key="LOCGeneralExtensionPackageError">एक्स्टेंशन नीट पॅकेज केले नाही.</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">थीम नीट पॅकेज केली नाही.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">&quot;{0}&quot; हे एक्स्टेंशन नीट लोड होण्यात अयशस्वी.</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError"></sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">&quot;{0}&quot; हे एक्स्टेंशन लोड करता आले नाही. प्लेनाइटची सध्याची आवृत्ती समर्थित नाही.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">&quot;{0}&quot; ही थीम नीट लोड करण्यात अपयशी.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError"></sys:String>

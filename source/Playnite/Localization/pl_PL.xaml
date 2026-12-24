@@ -831,6 +831,7 @@ Więcej informacji na https://playnite.link/cefstartup</sys:String>
     <sys:String x:Key="LOCGeneralExtensionPackageError">Rozszerzenie zostało niepoprawnie spakowane.</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">Motyw został niepoprawnie spakowany.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">Rozszerzenie &quot;{0}&quot; nie zostało prawidłowo wczytane.</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError"></sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">Nie można załadować &quot;{0}&quot; rozszerzeń, obecna wersja Playnite nie jest wspierana.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">Motyw &quot;{0}&quot; nie został prawidłowo wczytany.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError">Nie można załadować &quot;{0}&quot; motywów, obecna wersja Playnite nie jest wspierana.</sys:String>

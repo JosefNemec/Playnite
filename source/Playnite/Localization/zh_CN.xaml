@@ -829,6 +829,7 @@
     <sys:String x:Key="LOCGeneralExtensionPackageError">扩展未被正确打包。</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">主题未被正确打包。</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">扩展“{0}”载入失败。</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError">扩展“{0}”加载失败，因为Windows智能应用控制阻止了它加载。</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">无法加载扩展“{0}”，当前版本的 Playnite 不支持。</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">主题“{0}”载入失败。</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError">无法加载主题“{0}”，当前版本的 Playnite 不支持。</sys:String>

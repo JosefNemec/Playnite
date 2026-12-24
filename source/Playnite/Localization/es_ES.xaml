@@ -828,6 +828,7 @@ Más información en https://playnite.link/cefstartup</sys:String>
     <sys:String x:Key="LOCGeneralExtensionPackageError">La extensión no está empaquetada correctamente.</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">El tema no está empaquetado correctamente.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">La extensión &quot;{0}&quot; no se pudo cargar correctamente.</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError">La extensión&quot;{0}&quot; ha fallado porque el control de Windows Smart App la ha bloqueado.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">No se puede cargar la extensión &quot;{0}&quot;, la versión actual de Playnite no es compatible.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">El tema &quot;{0}&quot; no se pudo cargar correctamente.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError">No se puede cargar el tema &quot;{0}&quot;, la versión actual de Playnite no es compatible.</sys:String>

@@ -836,6 +836,7 @@ https://playnite.link/cefstartup</sys:String>
     <sys:String x:Key="LOCGeneralExtensionPackageError">הרחבה אינה ארוזה כראוי.</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">ערכת נושא אינה ארוזה כראוי.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">הרחבה &quot;{0}&quot; נכשלה להיטען כראוי.</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError"></sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">אין אפשרת לטעון את ההרחבה &quot;{0}&quot;, הגרסה הנוכחית של פליינייט לא נתמכת.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">ערכת נושא &quot;{0}&quot; נכשלה להיטען כראוי.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError">אין אפשרת לטעון את ערכת הנושא &quot;{0}&quot;, הגרסה הנוכחית של פליינייט לא נתמכת.</sys:String>
