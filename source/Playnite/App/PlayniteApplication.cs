@@ -658,12 +658,7 @@ namespace Playnite
                 {
                     if (backupOptions == null || !backupOptions.ClosedWhenDone)
                     {
-                        Restart(new CmdLineOptions
-                        {
-                            StartClosedToTray = CmdLine.StartClosedToTray,
-                            HideSplashScreen = CmdLine.HideSplashScreen,
-                            StartInFullscreen = CmdLine.StartInFullscreen
-                        }, false);
+                        Restart(CmdLine.GetPostBackupOptions(), false);
                     }
                 }
 
