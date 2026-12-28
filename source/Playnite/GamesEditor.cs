@@ -855,6 +855,7 @@ namespace Playnite
             if (game.CompletionStatusId != status.Id)
             {
                 game.CompletionStatusId = status.Id;
+                game.Modified = DateTime.Now;
                 Database.Games.Update(game);
             }
         }
