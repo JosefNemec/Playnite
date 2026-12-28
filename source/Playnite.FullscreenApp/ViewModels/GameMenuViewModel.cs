@@ -177,6 +177,7 @@ namespace Playnite.FullscreenApp.ViewModels
             if (passed)
             {
                 setter(selectedItem.Id);
+                Game.Modified = DateTime.Now;
                 mainModel.Database.Games.Update(Game);
             }
         }
@@ -191,6 +192,7 @@ namespace Playnite.FullscreenApp.ViewModels
             if (passed)
             {
                 setter(selectedItems.HasItems() ? selectedItems.Select(a => a.Id).ToList() : null);
+                Game.Modified = DateTime.Now;
                 mainModel.Database.Games.Update(Game);
             }
         }
@@ -203,6 +205,7 @@ namespace Playnite.FullscreenApp.ViewModels
             if (passed)
             {
                 setter(selectedItem);
+                Game.Modified = DateTime.Now;
                 mainModel.Database.Games.Update(Game);
             }
         }
