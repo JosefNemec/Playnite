@@ -823,6 +823,7 @@ Playnite må startes på nytt for å fullføre installasjonen. Vil du starte på
     <sys:String x:Key="LOCGeneralExtensionPackageError">Utvidelse er ikke pakket ordentlig.</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">Tema er ikke pakket ordentlig.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">Utvidelsen &quot;{0}&quot; lastet ikke inn riktig.</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError"></sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">Kan ikke laste utvidelsen &quot;{0}&quot;. Denne versjonen av Playnite er ikke støttet.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">Temaet &quot;{0}&quot; lastet ikke inn riktig.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError">Kan ikke laste inn temaet &quot;{0}&quot;. Denne versjonen av Playnite er ikke støttet.</sys:String>

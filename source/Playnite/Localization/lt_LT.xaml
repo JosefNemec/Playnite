@@ -812,6 +812,7 @@ Prašome įtraukti nurodytą ID į klaidos pranešimą:</sys:String>
     <sys:String x:Key="LOCGeneralExtensionPackageError"></sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError"></sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">Plėtinio &quot;{0}&quot; nepavyko tinkamai įkelti.</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError"></sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">Nepavyko įkelti plėtinio &quot;{0}&quot;, dabartinė Playnite versija nepalaikoma.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">Temos &quot;{0}&quot; nepavyko tinkamai įkelti.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError">Nepavyko įkelti temos &quot;{0}&quot;, dabartinė Playnite versija nepalaikoma.</sys:String>

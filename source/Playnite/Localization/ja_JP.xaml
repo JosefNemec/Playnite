@@ -832,6 +832,7 @@
     <sys:String x:Key="LOCGeneralExtensionPackageError">拡張機能は適切にパッケージされていません。</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">テーマは適切にパッケージされていません。</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">拡張機能 &quot;{0}&quot; を正常に読み込めませんでした。</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError">Windows のスマート アプリ コントロールによって読み込みがブロックされたため、拡張機能 &quot;{0}&quot; を正常に読み込めませんでした。</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">拡張機能 &quot;{0}&quot; を読み込むことができません。現在の Playnite バージョンではサポートされていません。</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">テーマ &quot;{0}&quot; を正常に読み込めませんでした。</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError">テーマ &quot;{0}&quot; を読み込むことができません。現在の Playnite のバージョンではサポートされていません。</sys:String>

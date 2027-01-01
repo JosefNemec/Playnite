@@ -828,6 +828,7 @@ Bilgi için: https://playnite.link/cefstartup</sys:String>
     <sys:String x:Key="LOCGeneralExtensionPackageError">Uzantı düzgün paketlenmemiş.</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">Tema düzgün paketlenmemiş.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">&quot;{0}&quot; uzantısı düzgün yüklenemedi.</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError"></sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">&quot;{0}&quot; uzantısı yüklenemiyor, mevcut Playnite sürümü desteklenmiyor.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">&quot;{0}&quot; teması düzgün yüklenemedi.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError">&quot;{0}&quot; teması yüklenemiyor, mevcut Playnite sürümü desteklenmiyor.</sys:String>

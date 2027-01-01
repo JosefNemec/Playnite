@@ -806,6 +806,7 @@ Upravo je(ih) koristi {1} igra(e) i {2} emulator(a).</sys:String>
     <sys:String x:Key="LOCGeneralExtensionPackageError">Proširenje nije ispravno zapakirano</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">Tema nije ispravno zapakirana</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">Proširenje &quot;{0}&quot; se nije ispravno učitalo</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError"></sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">Nije moguće učitati proširenje &quot;{0}&quot;, trenutna verzija Playnite-a nije podržana</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">Tema &quot;{0}&quot; se nije uspjela ispravno učitati</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError">Nije moguće učitati temu &quot;{0}&quot;, trenutna verzija Playnite-a nije podržana</sys:String>

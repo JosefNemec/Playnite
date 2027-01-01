@@ -828,6 +828,7 @@ Pro více informací navštivte: https://playnite.link/cefstartup</sys:String>
     <sys:String x:Key="LOCGeneralExtensionPackageError">Rozšíření není správně zabaleno.</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">Motiv není správně zabalen.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">Rozšíření &quot;{0}&quot; se nepodařilo správně načíst.</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError">Rozšíření &quot;{0}&quot; se nepodařilo správně načíst, protože Windows Smart App Control zablokoval jeho načtení.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">Nelze načíst rozšíření &quot;{0}&quot;, současná verze Playnite není podporována.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">Motiv &quot;{0}&quot; se nepodařilo správně načíst.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError">Nelze načíst motiv &quot;{0}&quot;, současná verze Playnite není podporována.</sys:String>

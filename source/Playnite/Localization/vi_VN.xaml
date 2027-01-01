@@ -831,6 +831,7 @@ Sự phát triển của Playnite được hỗ trợ bởi những khách hàng
     <sys:String x:Key="LOCGeneralExtensionPackageError">Tiện ích mở rộng không được đóng gói đúng cách.</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">Chủ đề không được đóng gói đúng cách.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">Không thể tải đúng tiện ích &quot;{0}&quot;.</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError">Phần mở rộng &quot;{0}&quot; không tải được vì Phần điểu khiển Ứng dụng Thông minh của Windows chặn không cho tải.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">Không thể tải tiện ích mở rộng &quot;{0}&quot;, phiên bản Playnite hiện tại không được hỗ trợ.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">Không thể tải đúng tiện ích &quot;{0}&quot;.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError">Không thể tải giao diện mở rộng &quot;{0}&quot;, phiên bản Playnite hiện tại không được hỗ trợ.</sys:String>

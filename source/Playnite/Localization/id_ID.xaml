@@ -819,6 +819,7 @@ Informasi lebih lanjut klik di https://playnite.link/cefstartup</sys:String>
     <sys:String x:Key="LOCGeneralExtensionPackageError">Ekstensi tidak dikemas dengan benar.</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">Tema tidak dikemas dengan benar.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">Ekstensi &quot;{0}&quot; gagal untuk dimuat dengan sempurna.</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError"></sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">Tidak dapat memuat ekstensi &quot;{0}&quot;, versi Playnite saat ini tidak didukung.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">Tema &quot;{0}&quot; gagal dimuat dengan sempurna</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError">Tidak dapat memuat tema &quot;{0}&quot;, versi Playnite saat ini tidak mendukung.</sys:String>

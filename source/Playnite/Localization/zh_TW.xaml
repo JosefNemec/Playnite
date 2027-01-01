@@ -830,6 +830,7 @@
     <sys:String x:Key="LOCGeneralExtensionPackageError">擴充功能未被正確封裝</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">佈景主題未被正確封裝</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">擴充功能 &quot;{0}&quot; 載入失敗</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError"></sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">無法載入&quot;{0}&quot;擴充功能，目前版本的Playnite不支援此功能。</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">佈景主題 &quot;{0}&quot; 載入失敗</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError">無法載入&quot;{0}&quot;佈景主題，目前版本的Playnite不支援此功能。</sys:String>

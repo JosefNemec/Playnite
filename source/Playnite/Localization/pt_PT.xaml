@@ -821,6 +821,7 @@ Mais informações em https://playnite.link/cefstartup</sys:String>
     <sys:String x:Key="LOCGeneralExtensionPackageError">A extensão não está corretamente empacotada.</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">&quot;O tema não está corretamente empacotado.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">A extensão &quot;{0}&quot; não carregou corretamente.</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError"></sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">Não é possível carregar a extensão &quot;{0}&quot;, a versão atual do Playnite não é suportada.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">O tema &quot;{0}&quot; não carregou corretamente.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError">&quot;Não é possível carregar o tema &quot;{0}&quot;, a versão atual do Playnite não é suportada.</sys:String>

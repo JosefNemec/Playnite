@@ -59,7 +59,8 @@ namespace Playnite.Plugins
     {
         None,
         Uknown,
-        SDKVersion
+        SDKVersion,
+        SAC,
     }
 
     public class ExtensionFactory : ObservableObject, IDisposable
@@ -439,6 +440,8 @@ namespace Playnite.Plugins
                 }
                 catch (Exception e) when (!PlayniteEnvironment.ThrowAllErrors)
                 {
+                    var exceptions = new List<Exception>();
+                    exceptions.Add(e);
                     logger.Error(e.InnerException, $"Failed to load plugin: {desc.Name}");
                     if (e.InnerException == null)
                     {
@@ -449,11 +452,18 @@ namespace Playnite.Plugins
                     {
                         foreach (var loaderException in reflectionTypeLoadException.LoaderExceptions)
                         {
+                            exceptions.Add(loaderException);
                             logger.Error(loaderException, string.Empty);
                         }
                     }
 
-                    FailedExtensions.Add((desc, AddonLoadError.Uknown));
+                    var error = AddonLoadError.Uknown;
+                    // Detect specific Smart App Control related load fail.
+                    // 0x800711C7 is actually not set in HResult, it's in exception message and replaced by .NET to generic 0x80131524
+                    if (exceptions.Any(a => a.Message.Contains("0x800711C7")))
+                        error = AddonLoadError.SAC;
+
+                    FailedExtensions.Add((desc, error));
                 }
             }
         }

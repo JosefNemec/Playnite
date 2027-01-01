@@ -828,6 +828,7 @@ Mer information på https://playnite.link/cefstartup</sys:String>
     <sys:String x:Key="LOCGeneralExtensionPackageError">Tillägg är inte paketerat på rätt sätt.</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">Tema är inte paketerat på rätt sätt.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">{0} tillägget lyckades inte ladda in korrekt.</sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError"></sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">Kan inte ladda &quot;{0}&quot; tillägg, nuvarande Playnite-versionen stöds inte.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">Tema &quot;{0}&quot; misslyckades att ladda ordentligt.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError">Kan inte ladda &quot;{0}&quot; tema, nuvarande Playnite-versionen stöds inte.</sys:String>
