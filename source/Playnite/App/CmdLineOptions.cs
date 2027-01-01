@@ -72,6 +72,21 @@ namespace Playnite
         [Option("fullscreenheight")]
         public int FullscreenHeight { get; set; }
 
+        // Playnite restarts after a backup, so the original startup action has to be passed to the new instance.
+        public CmdLineOptions GetPostBackupOptions()
+        {
+            return new CmdLineOptions
+            {
+                Start = Start,
+                ActionIndex = ActionIndex,
+                UriData = UriData,
+                InstallExtension = InstallExtension,
+                StartClosedToTray = StartClosedToTray,
+                HideSplashScreen = HideSplashScreen,
+                StartInFullscreen = StartInFullscreen
+            };
+        }
+
         public override string ToString()
         {
             return Parser.Default.FormatCommandLine(this);
