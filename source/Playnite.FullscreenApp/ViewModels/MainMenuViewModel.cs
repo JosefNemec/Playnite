@@ -69,7 +69,7 @@ namespace Playnite.FullscreenApp.ViewModels
         {
             Close();
             MainModel.CloseView();
-            MainModel.App.Quit();
+            MainModel.App.Quit(AppShutdownMode.Shutdown);
         }
 
         public void SwitchToDesktopMode()
@@ -126,7 +126,7 @@ namespace Playnite.FullscreenApp.ViewModels
 
             if (!PlayniteEnvironment.IsDebuggerAttached)
             {
-                MainModel.App.QuitAndExecute(Computer.Shutdown);
+                MainModel.App.QuitAndExecute(Computer.Shutdown, AppShutdownMode.Shutdown);
             }
         }
 
@@ -182,7 +182,7 @@ namespace Playnite.FullscreenApp.ViewModels
 
             if (!PlayniteEnvironment.IsDebuggerAttached)
             {
-                MainModel.App.QuitAndStart(Computer.RestartCmd.path, Computer.RestartCmd.args);
+                MainModel.App.QuitAndStart(AppShutdownMode.Shutdown, Computer.RestartCmd.path, Computer.RestartCmd.args);
             }
         }
 

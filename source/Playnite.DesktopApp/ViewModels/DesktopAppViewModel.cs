@@ -379,7 +379,7 @@ namespace Playnite.DesktopApp.ViewModels
         public void ShutdownApp()
         {
             Dispose();
-            App.Quit();
+            App.Quit(AppShutdownMode.Shutdown);
         }
 
         protected void InitializeView()
@@ -994,6 +994,7 @@ namespace Playnite.DesktopApp.ViewModels
 
             CloseView();
             App.QuitAndStart(
+                AppShutdownMode.ModeSwitch,
                 PlaynitePaths.FullscreenExecutablePath,
                 new CmdLineOptions()
                 {

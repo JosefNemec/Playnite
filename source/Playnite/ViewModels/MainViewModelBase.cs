@@ -852,7 +852,7 @@ namespace Playnite.ViewModels
         {
         }
 
-        private void RunAppScript(string script, string eventName)
+        private void RunAppScript(string script, string eventName, Dictionary<string, object> extraProps = null)
         {
             if (script.IsNullOrWhiteSpace())
             {
@@ -866,12 +866,23 @@ namespace Playnite.ViewModels
                     throw new Exception(ResourceProvider.GetString(LOC.ErrorPowerShellNotInstalled));
                 }
 
+                var props = new Dictionary<string, object>
+                {
+                    { "PlayniteApi", App.PlayniteApiGlobal }
+                };
+
+                if (extraProps.HasItems())
+                {
+                    foreach (var extraProp in extraProps)
+                        props[extraProp.Key] = extraProp.Value;
+                }
+
                 using (var runtime = new PowerShellRuntime($"app {eventName} script"))
                 {
                     runtime.Execute(
                         script,
                         PlaynitePaths.ProgramPath,
-                        new Dictionary<string, object> { { "PlayniteApi", App.PlayniteApiGlobal } });
+                        props);
                 }
             }
             catch (Exception exc) when (!PlayniteEnvironment.ThrowAllErrors)
@@ -900,9 +911,9 @@ namespace Playnite.ViewModels
             }
         }
 
-        public void RunShutdowScript()
+        public void RunShutdowScript(AppShutdownMode mode)
         {
-            RunAppScript(AppSettings.AppShutdownScript, "shutdown");
+            RunAppScript(AppSettings.AppShutdownScript, "shutdown", new() { ["AppShutdownMode"] = mode });
         }
 
         public void RestartAppSkipLibUpdate()

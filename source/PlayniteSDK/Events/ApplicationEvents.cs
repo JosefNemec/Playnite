@@ -255,6 +255,7 @@ namespace Playnite.SDK.Events
     /// </summary>
     public class OnApplicationStoppedEventArgs
     {
+        public AppShutdownMode Mode { get; internal set; }
     }
 
     /// <summary>

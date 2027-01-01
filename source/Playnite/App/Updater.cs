@@ -116,6 +116,7 @@ namespace Playnite
             var fullscreen = mode == ApplicationMode.Fullscreen ? "/FULLSCREEN" : "";
             logger.Info("Installing new update to {0}, in {1} mode".Format(PlaynitePaths.ProgramPath, portable));
             playniteApp.QuitAndStart(
+                AppShutdownMode.Restart,
                 updaterPath,
                 @"/SILENT /NOCANCEL /DIR=""{0}"" /UPDATE {1} {2}".Format(PlaynitePaths.ProgramPath, portable, fullscreen),
                 !FileSystem.CanWriteToFolder(PlaynitePaths.ProgramPath));

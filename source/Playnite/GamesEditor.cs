@@ -1404,7 +1404,7 @@ namespace Playnite
             {
                 if (AppSettings.AfterLaunch == AfterLaunchOptions.Close)
                 {
-                    Application.Quit();
+                    Application.Quit(AppShutdownMode.Shutdown);
                 }
                 else if (AppSettings.AfterLaunch == AfterLaunchOptions.Minimize)
                 {
@@ -1415,7 +1415,7 @@ namespace Playnite
             {
                 if (AppSettings.AfterLaunch == AfterLaunchOptions.Close)
                 {
-                    Application.Quit();
+                    Application.Quit(AppShutdownMode.Shutdown);
                     return;
                 }
 
@@ -1508,7 +1508,7 @@ namespace Playnite
             Extensions.InvokeOnGameStopped(game, args.SessionLength, false);
             if (Application.Mode == ApplicationMode.Desktop && AppSettings.AfterGameClose == AfterGameCloseOptions.Exit)
             {
-                Application.Quit();
+                Application.Quit(AppShutdownMode.Shutdown);
             }
 
             if (AppSettings.ClientAutoShutdown.ShutdownClients && !game.IsCustomGame)

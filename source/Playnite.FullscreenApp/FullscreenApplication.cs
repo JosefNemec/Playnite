@@ -83,7 +83,7 @@ namespace Playnite.FullscreenApp
             if (!AppSettings.FirstTimeWizardComplete)
             {
                 Dialogs.ShowErrorMessage(ResourceProvider.GetString("LOCFullscreenFirstTimeError"), "");
-                ReleaseResources();
+                ReleaseResources(AppShutdownMode.ModeSwitch);
                 FileSystem.DeleteFile(PlaynitePaths.SafeStartupFlagFile);
                 ProcessStarter.StartProcess(PlaynitePaths.DesktopExecutablePath, new CmdLineOptions() { MasterInstance = true }.ToString());
                 CurrentNative.Shutdown(0);
@@ -218,7 +218,7 @@ namespace Playnite.FullscreenApp
         {
             options.MasterInstance = true;
             options.UserDataDir = CmdLine.UserDataDir;
-            QuitAndStart(PlaynitePaths.FullscreenExecutablePath, options.ToString(), saveSettings: saveSettings);
+            QuitAndStart(AppShutdownMode.Restart, PlaynitePaths.FullscreenExecutablePath, options.ToString(), saveSettings: saveSettings);
         }
 
         public override void ShowWindowsNotification(string title, string body, Action action)
@@ -238,14 +238,14 @@ namespace Playnite.FullscreenApp
             }
         }
 
-        public override void ReleaseResources(bool releaseCefSharp = true)
+        public override void ReleaseResources(AppShutdownMode mode, bool releaseCefSharp = true)
         {
             if (ResourcesReleased)
             {
                 return;
             }
 
-            base.ReleaseResources(releaseCefSharp);
+            base.ReleaseResources(mode, releaseCefSharp);
             exitSDLEventLoop = true;
             GameController?.Dispose();
             if (Audio != null)

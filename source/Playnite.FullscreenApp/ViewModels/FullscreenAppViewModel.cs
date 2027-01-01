@@ -770,6 +770,7 @@ namespace Playnite.FullscreenApp.ViewModels
 
             CloseView();
             App.QuitAndStart(
+                AppShutdownMode.ModeSwitch,
                 PlaynitePaths.DesktopExecutablePath,
                 new CmdLineOptions()
                 {
@@ -877,7 +878,7 @@ namespace Playnite.FullscreenApp.ViewModels
                 // Got some weird crashes here from systems with 0x0 display resolution...
                 Logger.Error(e, "Failed to initialize view size and position.");
                 Dialogs.ShowErrorMessage("Failed to initialize view size and position.");
-                App.Quit();
+                App.Quit(AppShutdownMode.Shutdown);
                 return;
             }
 

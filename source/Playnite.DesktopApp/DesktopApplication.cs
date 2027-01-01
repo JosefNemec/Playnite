@@ -121,12 +121,12 @@ namespace Playnite.DesktopApp
             MainModel.WindowState = WindowState.Minimized;
         }
 
-        public override void ReleaseResources(bool releaseCefSharp = true)
+        public override void ReleaseResources(AppShutdownMode mode, bool releaseCefSharp = true)
         {
             if (ResourcesReleased)
                 return;
 
-            base.ReleaseResources(releaseCefSharp);
+            base.ReleaseResources(mode, releaseCefSharp);
             trayIcon?.Dispose();
             MainModel?.UnregisterSystemSearchHotkey();
             exitSDLEventLoop = true;
@@ -144,7 +144,7 @@ namespace Playnite.DesktopApp
         {
             options.MasterInstance = true;
             options.UserDataDir = CmdLine.UserDataDir;
-            QuitAndStart(PlaynitePaths.DesktopExecutablePath, options.ToString(), saveSettings: saveSettings);
+            QuitAndStart(AppShutdownMode.Restart, PlaynitePaths.DesktopExecutablePath, options.ToString(), saveSettings: saveSettings);
         }
 
         public override void InstantiateApp()

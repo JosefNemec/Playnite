@@ -24,4 +24,23 @@ namespace Playnite.SDK
         [Description("Fullscreen")]
         Fullscreen
     }
+
+    /// <summary>
+    /// Respresents reasons for application shutdown.
+    /// </summary>
+    public enum AppShutdownMode
+    {
+        /// <summary>
+        /// Standard application shutdown.
+        /// </summary>
+        Shutdown,
+        /// <summary>
+        /// App is shutting down to restart itself in the same mode.
+        /// </summary>
+        Restart,
+        /// <summary>
+        /// App is shutting down to restart in different mode.
+        /// </summary>
+        ModeSwitch
+    }
 }
