@@ -75,6 +75,36 @@ namespace Playnite.Tests
         }
 
         [Test]
+        public void OutputFileRotatingBackupTest()
+        {
+            using var temp = TempDirectory.Create();
+            using var temp2 = TempDirectory.Create();
+
+            FileSystem.CreateFile(Path.Combine(temp.TempPath, "PlayniteBackup-2021-07-01-01-01-01.zip"));
+            FileSystem.CreateFile(Path.Combine(temp.TempPath, "PlayniteBackup-2021-07-02-01-01-01.zip"));
+            FileSystem.CreateFile(Path.Combine(temp.TempPath, "PlayniteBackup-2021-07-03-01-01-01.zip"));
+
+            // Custom file name: rotating backups are kept
+            var backupOptions = new BackupOptions
+            {
+                DataDir = temp2.TempPath,
+                LibraryDir = Path.Combine(temp2.TempPath, "lib"),
+                OutputFile = Path.Combine(temp.TempPath, "my backup.zip")
+            };
+
+            Backup.BackupData(backupOptions, CancellationToken.None);
+            Assert.AreEqual(4, Directory.GetFiles(temp.TempPath).Length);
+
+            // Rotating file name: old backups are removed
+            backupOptions.OutputFile = Path.Combine(temp.TempPath, "PlayniteBackup-2021-07-04-01-01-01.zip");
+            backupOptions.RotatingBackups = 1;
+            Backup.BackupData(backupOptions, CancellationToken.None);
+            CollectionAssert.AreEquivalent(
+                new string[] { "my backup.zip", "PlayniteBackup-2021-07-03-01-01-01.zip", "PlayniteBackup-2021-07-04-01-01-01.zip" },
+                Directory.GetFiles(temp.TempPath).Select(a => Path.GetFileName(a)));
+        }
+
+        [Test]
         public void FolderCreationTest()
         {
             using var temp = TempDirectory.Create();

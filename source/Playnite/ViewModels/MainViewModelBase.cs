@@ -1058,7 +1058,8 @@ namespace Playnite.ViewModels
                     OutputFile = backupFile,
                     DataDir = PlaynitePaths.ConfigRootPath,
                     LibraryDir = GameDatabase.GetFullDbPath(AppSettings.DatabasePath),
-                    BackupItems = selectedBackupItems
+                    BackupItems = selectedBackupItems,
+                    RotatingBackups = AppSettings.RotatingBackups
                 };
 
                 FileSystem.WriteStringToFile(PlaynitePaths.BackupActionFile, Serialization.ToJson(options));
