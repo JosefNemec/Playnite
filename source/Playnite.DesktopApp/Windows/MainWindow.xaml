@@ -47,6 +47,9 @@
         <KeyBinding Command="{Binding AddCustomGameCommand}"
                 Key ="{Binding AddCustomGameCommand.Gesture.Key}"
                 Modifiers="{Binding AddCustomGameCommand.Gesture.Modifiers}" />
+        <KeyBinding Command="{Binding AddInstalledGamesCommand}"
+                Key ="{Binding AddInstalledGamesCommand.Gesture.Key}"
+                Modifiers="{Binding AddInstalledGamesCommand.Gesture.Modifiers}" />
         <KeyBinding Command="{Binding OpenAboutCommand}"
                 Key ="{Binding OpenAboutCommand.Gesture.Key}"
                 Modifiers="{Binding OpenAboutCommand.Gesture.Modifiers}" />
