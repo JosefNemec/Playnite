@@ -761,8 +761,12 @@ namespace Playnite
 
         public void SetHideGame(Game game, bool state)
         {
-            game.Hidden = state;
-            Database.Games.Update(game);
+            if (game.Hidden != state)
+            {
+                game.Hidden = state;
+                game.Modified = DateTime.Now;
+                Database.Games.Update(game);
+            }
         }
 
         public void SetHideGames(List<Game> games, bool state)
@@ -778,8 +782,12 @@ namespace Playnite
 
         public void SetHdrSupport(Game game, bool state)
         {
-            game.EnableSystemHdr = state;
-            Database.Games.Update(game);
+            if (game.EnableSystemHdr != state)
+            {
+                game.EnableSystemHdr = state;
+                game.Modified = DateTime.Now;
+                Database.Games.Update(game);
+            }
         }
 
         public void SetHdrSupport(List<Game> games, bool state)
@@ -796,6 +804,7 @@ namespace Playnite
         public void ToggleHideGame(Game game)
         {
             game.Hidden = !game.Hidden;
+            game.Modified = DateTime.Now;
             Database.Games.Update(game);
         }
 
@@ -812,8 +821,12 @@ namespace Playnite
 
         public void SetFavoriteGame(Game game, bool state)
         {
-            game.Favorite = state;
-            Database.Games.Update(game);
+            if (game.Favorite != state)
+            {
+                game.Favorite = state;
+                game.Modified = DateTime.Now;
+                Database.Games.Update(game);
+            }
         }
 
         public void SetFavoriteGames(List<Game> games, bool state)
@@ -830,12 +843,14 @@ namespace Playnite
         public void ToggleHdrGame(Game game)
         {
             game.EnableSystemHdr = !game.EnableSystemHdr;
+            game.Modified = DateTime.Now;
             Database.Games.Update(game);
         }
 
         public void ToggleFavoriteGame(Game game)
         {
             game.Favorite = !game.Favorite;
+            game.Modified = DateTime.Now;
             Database.Games.Update(game);
         }
 
@@ -855,6 +870,7 @@ namespace Playnite
             if (game.CompletionStatusId != status.Id)
             {
                 game.CompletionStatusId = status.Id;
+                game.Modified = DateTime.Now;
                 Database.Games.Update(game);
             }
         }

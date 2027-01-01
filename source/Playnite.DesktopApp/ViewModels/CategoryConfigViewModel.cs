@@ -179,6 +179,8 @@ namespace Playnite.DesktopApp.ViewModels
                         {
                             game.CategoryIds = null;
                         }
+
+                        game.Modified = DateTime.Now;
                     }
 
                     database.Games.Update(games);
@@ -195,6 +197,7 @@ namespace Playnite.DesktopApp.ViewModels
                         game.CategoryIds = null;
                     }
 
+                    game.Modified = DateTime.Now;
                     database.Games.Update(game);
                 }
             }
