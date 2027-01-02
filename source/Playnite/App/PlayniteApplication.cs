@@ -458,13 +458,13 @@ namespace Playnite
             // Don't dispose CefSharp here because of bug in CefSharp during system shutdown
             // https://github.com/JosefNemec/Playnite/issues/866
             AppSettings?.SaveSettings();
-            ReleaseResources(false);
+            ReleaseResources(AppShutdownMode.Shutdown, false);
             CurrentNative.Shutdown(0);
         }
 
         private void Application_Exit(object sender, ExitEventArgs e)
         {
-            ReleaseResources();
+            ReleaseResources(AppShutdownMode.Shutdown);
         }
 
         // This is necessary because automatic and manual assembly redirects via App.config don't work
@@ -658,17 +658,12 @@ namespace Playnite
                 {
                     if (backupOptions == null || !backupOptions.ClosedWhenDone)
                     {
-                        Restart(new CmdLineOptions
-                        {
-                            StartClosedToTray = CmdLine.StartClosedToTray,
-                            HideSplashScreen = CmdLine.HideSplashScreen,
-                            StartInFullscreen = CmdLine.StartInFullscreen
-                        }, false);
+                        Restart(CmdLine.GetPostBackupOptions(), false);
                     }
                 }
 
                 FileSystem.DeleteFile(PlaynitePaths.SafeStartupFlagFile);
-                Quit(false);
+                Quit(AppShutdownMode.Shutdown, false);
                 return;
             }
             else if (!CmdLine.RestoreBackup.IsNullOrEmpty())
@@ -704,13 +699,13 @@ namespace Playnite
                 }
 
                 FileSystem.DeleteFile(PlaynitePaths.SafeStartupFlagFile);
-                Quit(false);
+                Quit(AppShutdownMode.Shutdown, false);
                 return;
             }
 
             if (!Startup())
             {
-                Quit();
+                Quit(AppShutdownMode.Shutdown);
                 return;
             }
 
@@ -889,7 +884,7 @@ namespace Playnite
                     break;
 
                 case CmdlineCommand.Shutdown:
-                    Quit();
+                    Quit(AppShutdownMode.Shutdown);
                     break;
 
                 case CmdlineCommand.BackupData:
@@ -1076,7 +1071,7 @@ namespace Playnite
                 Dialogs.ShowErrorMessage(
                     ResourceProvider.GetString("LOCCefSharpInitError"),
                     ResourceProvider.GetString("LOCStartupError"));
-                Quit();
+                Quit(AppShutdownMode.Shutdown);
                 return false;
             }
 
@@ -1217,7 +1212,7 @@ namespace Playnite
             }
         }
 
-        public void Quit(bool saveSettings = true)
+        public void Quit(AppShutdownMode mode, bool saveSettings = true)
         {
             logger.Info("Shutting down Playnite");
             if (saveSettings)
@@ -1225,11 +1220,11 @@ namespace Playnite
                 AppSettings?.SaveSettings();
             }
 
-            ReleaseResources();
+            ReleaseResources(mode);
             CurrentNative.Shutdown(0);
         }
 
-        public void QuitAndStart(string path, string arguments, bool asAdmin = false, bool saveSettings = true)
+        public void QuitAndStart(AppShutdownMode mode, string path, string arguments, bool asAdmin = false, bool saveSettings = true)
         {
             logger.Info("Shutting down Playnite and starting an app.");
             if (saveSettings)
@@ -1237,7 +1232,7 @@ namespace Playnite
                 AppSettings?.SaveSettings();
             }
 
-            ReleaseResources();
+            ReleaseResources(mode);
 
             try
             {
@@ -1253,7 +1248,7 @@ namespace Playnite
             CurrentNative.Shutdown(0);
         }
 
-        public void QuitAndExecute(Action action, bool saveSettings = true)
+        public void QuitAndExecute(Action action, AppShutdownMode mode, bool saveSettings = true)
         {
             logger.Info("Shutting down Playnite and executing an action.");
             if (saveSettings)
@@ -1261,7 +1256,7 @@ namespace Playnite
                 AppSettings?.SaveSettings();
             }
 
-            ReleaseResources();
+            ReleaseResources(mode);
 
             try
             {
@@ -1279,7 +1274,7 @@ namespace Playnite
 
         public abstract void Restart(CmdLineOptions options, bool saveSettings = true);
 
-        public virtual void ReleaseResources(bool releaseCefSharp = true)
+        public virtual void ReleaseResources(AppShutdownMode mode, bool releaseCefSharp = true)
         {
             if (ResourcesReleased)
             {
@@ -1322,8 +1317,8 @@ namespace Playnite
             }
 
             updateCheckTimer?.Dispose();
-            MainModelBase?.RunShutdowScript();
-            Extensions?.NotifiyOnApplicationStopped();
+            MainModelBase?.RunShutdowScript(mode);
+            Extensions?.NotifiyOnApplicationStopped(mode);
             Dialogs.ActivateGlobalProgress(_ =>
             {
                 try

@@ -823,7 +823,7 @@ namespace Playnite.Plugins
             }
         }
 
-        public void NotifiyOnApplicationStopped()
+        public void NotifiyOnApplicationStopped(AppShutdownMode mode)
         {
             foreach (var script in Scripts)
             {
@@ -841,7 +841,7 @@ namespace Playnite.Plugins
             {
                 try
                 {
-                    plugin.Plugin.OnApplicationStopped(new SDK.Events.OnApplicationStoppedEventArgs());
+                    plugin.Plugin.OnApplicationStopped(new SDK.Events.OnApplicationStoppedEventArgs() { Mode = mode });
                 }
                 catch (Exception e)
                 {

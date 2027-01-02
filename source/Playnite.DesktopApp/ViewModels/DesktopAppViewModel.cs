@@ -376,10 +376,10 @@ namespace Playnite.DesktopApp.ViewModels
             CrashHandlerViewModel.ReportIssue();
         }
 
-        public void ShutdownApp()
+        public override void ShutdownApp()
         {
             Dispose();
-            App.Quit();
+            App.Quit(AppShutdownMode.Shutdown);
         }
 
         protected void InitializeView()
@@ -994,6 +994,7 @@ namespace Playnite.DesktopApp.ViewModels
 
             CloseView();
             App.QuitAndStart(
+                AppShutdownMode.ModeSwitch,
                 PlaynitePaths.FullscreenExecutablePath,
                 new CmdLineOptions()
                 {
@@ -1461,6 +1462,11 @@ namespace Playnite.DesktopApp.ViewModels
                     Logger.Error(exc, $"Plugin {plugin.Description.Id} failed to process controller disconnected event.");
                 }
             }
+        }
+
+        public override void SwitchMode()
+        {
+            SwitchToFullscreenMode();
         }
     }
 }

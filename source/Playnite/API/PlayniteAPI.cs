@@ -35,6 +35,16 @@ namespace Playnite.API
         List<GamepadController> GetConnectedControllers();
         IReadOnlyList<IGamepad> GetConnectedControllers2();
         void StartGameAction(Guid gameId, GameAction action);
+        void ShutdownPlaynite();
+        void RestartPlaynite();
+        void RestartPlayniteInSafeMode();
+        void SwitchMode();
+        void ShutdownSystem();
+        void HibernateSystem();
+        void SleepSystem();
+        void RestartSystem();
+        void LockSystem();
+        void LogoutUser();
     }
 
     public class PlayniteApiRoot : IPlayniteAPIRoot
@@ -148,6 +158,85 @@ namespace Playnite.API
 
             mainModel.App.GamesEditor.ActivateAction(game, action);
         }
+
+        public void ShutdownPlaynite()
+        {
+            mainModel.ShutdownApp();
+        }
+
+        public void RestartPlaynite()
+        {
+            mainModel.RestartAppSkipLibUpdate();
+        }
+
+        public void RestartPlayniteInSafeMode()
+        {
+            mainModel.RestartAppSafe();
+        }
+
+        public void SwitchMode()
+        {
+            mainModel.SwitchMode();
+        }
+
+        public void ShutdownSystem()
+        {
+            mainModel.App.QuitAndExecute(Computer.Shutdown, AppShutdownMode.Shutdown);
+        }
+
+        public void HibernateSystem()
+        {
+            try
+            {
+                Computer.Hibernate();
+            }
+            catch (Exception e)
+            {
+                Dialogs.ShowErrorMessage(e.Message, "");
+            }
+        }
+
+        public void SleepSystem()
+        {
+            try
+            {
+                Computer.Sleep();
+            }
+            catch (Exception e)
+            {
+                Dialogs.ShowErrorMessage(e.Message, "");
+            }
+        }
+
+        public void RestartSystem()
+        {
+            mainModel.App.QuitAndStart(AppShutdownMode.Shutdown, Computer.RestartCmd.path, Computer.RestartCmd.args);
+        }
+
+        public void LockSystem()
+        {
+            try
+            {
+                Computer.Lock();
+            }
+            catch (Exception e)
+            {
+                Dialogs.ShowErrorMessage(e.Message, "");
+            }
+        }
+
+        public void LogoutUser()
+        {
+            try
+            {
+                Computer.Logout();
+                ShutdownPlaynite();
+            }
+            catch (Exception e)
+            {
+                Dialogs.ShowErrorMessage(e.Message, "");
+            }
+        }
     }
 
     public class PlayniteAPI : IPlayniteAPI
@@ -228,6 +317,56 @@ namespace Playnite.API
         public IReadOnlyList<IGamepad> GetConnectedControllers2()
         {
             return RootApi.GetConnectedControllers2();
+        }
+
+        public void ShutdownPlaynite()
+        {
+            RootApi.ShutdownPlaynite();
+        }
+
+        public void RestartPlaynite()
+        {
+            RootApi.RestartPlaynite();
+        }
+
+        public void RestartPlayniteInSafeMode()
+        {
+            RootApi.RestartPlayniteInSafeMode();
+        }
+
+        public void SwitchMode()
+        {
+            RootApi.SwitchMode();
+        }
+
+        public void ShutdownSystem()
+        {
+            RootApi.ShutdownSystem();
+        }
+
+        public void HibernateSystem()
+        {
+            RootApi.HibernateSystem();
+        }
+
+        public void SleepSystem()
+        {
+            RootApi.SleepSystem();
+        }
+
+        public void RestartSystem()
+        {
+            RootApi.RestartSystem();
+        }
+
+        public void LockSystem()
+        {
+            RootApi.LockSystem();
+        }
+
+        public void LogoutUser()
+        {
+            RootApi.LogoutUser();
         }
     }
 }

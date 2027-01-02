@@ -217,7 +217,8 @@ namespace Playnite.DesktopApp.ViewModels
                     Dialogs,
                     Database,
                     AppSettings), null);
-            }, (a) => Database?.IsOpen == true);
+            }, (a) => Database?.IsOpen == true,
+            new KeyGesture(Key.Insert, ModifierKeys.Control));
 
             AddEmulatedGamesCommand = new RelayCommand<object>((a) =>
             {

@@ -49,7 +49,7 @@ namespace Playnite.FullscreenApp.ViewModels
                 if (!ignoreCloseActions)
                 {
                     Dispose();
-                    App.Quit();
+                    App.Quit(AppShutdownMode.Shutdown);
                 }
             });
 

@@ -191,8 +191,9 @@ namespace Playnite
             {
                 FileSystem.DeleteFile(options.OutputFile);
             }
-            else
+            else if (Regex.IsMatch(Path.GetFileName(options.OutputFile), autoBackupFilePattern))
             {
+                // Only for rotating backups, other files must not cause their removal
                 var backupDir = Path.GetDirectoryName(options.OutputFile);
                 var files = Directory.GetFiles(backupDir, $"{autoBackupFileName}*.zip").Where(a => Regex.IsMatch(a, autoBackupFilePattern)).OrderBy(a => a).ToArray();
                 if (files.Length > options.RotatingBackups + 1)

@@ -28,7 +28,7 @@ Indeterminato - Nessuna modifica (mentre si modificano più giochi)</sys:String>
     <sys:String x:Key="LOCNoCategory">Nessuna categoria</sys:String>
     <sys:String x:Key="LOCNoPlatform">Nessuna piattaforma</sys:String>
     <sys:String x:Key="LOCCrashWindowTitle">Si è verificato un errore non recuperabile</sys:String>
-    <sys:String x:Key="LOCCrashDescription" xml:space="preserve">Descrivere brevemente le azioni intraprese prima del crash e quindi inviare informazioni diagnostiche.
+    <sys:String x:Key="LOCCrashDescription" xml:space="preserve">Descrivere brevemente le azioni intraprese prima del crash, quindi inviare informazioni diagnostiche.
 
 In alternativa, puoi cliccare sul pulsante 'Segnala Crash' per creare un nuovo problema GitHub e segnalare il crash manualmente.
 
@@ -78,9 +78,9 @@ Selezionando l'opzione &quot;Aggiungi alla lista delle esclusioni&quot; i giochi
     <sys:String x:Key="LOCGameStartError">Impossibile avviare gioco: {0}</sys:String>
     <sys:String x:Key="LOCGameStartActionError">Impossibile avviare l'azione: {0}</sys:String>
     <sys:String x:Key="LOCGameOpenLocationError">Impossibile aprire il percorso del gioco: {0}</sys:String>
-    <sys:String x:Key="LOCCalculateGameSizeError">Impossibile rilevare la dimensione di installazione del gioco: {0}</sys:String>
+    <sys:String x:Key="LOCCalculateGameSizeError">Impossibile rilevare la dimensione d'installazione del gioco: {0}</sys:String>
     <sys:String x:Key="LOCCalculateGameSizeErrorCaption">Errore di scansione dimensione installazione</sys:String>
-    <sys:String x:Key="LOCCalculateGamesSizeErrorMessage">Si sono verificati {0} errori durante la scansione delle dimensioni di installazione</sys:String>
+    <sys:String x:Key="LOCCalculateGamesSizeErrorMessage">Si sono verificati {0} errori durante la scansione delle dimensioni d'installazione</sys:String>
     <sys:String x:Key="LOCGameShortcutError">Impossibile creare il collegamento: {0}</sys:String>
     <sys:String x:Key="LOCManualOpenError">Impossibile aprire il manuale: {0}</sys:String>
     <sys:String x:Key="LOCGameInstallError">Impossibile installare il gioco: {0}</sys:String>
@@ -245,7 +245,7 @@ Selezionando l'opzione &quot;Aggiungi alla lista delle esclusioni&quot; i giochi
     <sys:String x:Key="LOCMenuAddGameManual">Manualmente…</sys:String>
     <sys:String x:Key="LOCMenuAddGameInstalled">Scansiona automaticamente…</sys:String>
     <sys:String x:Key="LOCMenuAddGameEmulated">Gioco emulato…</sys:String>
-    <sys:String x:Key="LOCMenuAddWindowsStore">Applicazione di Microsoft Store...</sys:String>
+    <sys:String x:Key="LOCMenuAddWindowsStore">Applicazione di Microsoft Store…</sys:String>
     <sys:String x:Key="LOCMenuAbout">Informazioni su Playnite</sys:String>
     <sys:String x:Key="LOCMenuIssues">Invia commento</sys:String>
     <sys:String x:Key="LOCMenuOpenFullscreen">Imposta a schermo intero</sys:String>
@@ -286,7 +286,7 @@ Selezionando l'opzione &quot;Aggiungi alla lista delle esclusioni&quot; i giochi
     <sys:String x:Key="LOCSettingsGridTileLayoutFSNote">Le seguenti opzioni avranno effetto anche sulla visualizzazione a griglia in modalità schermo intero</sys:String>
     <sys:String x:Key="LOCSettingsStrechModeLabel">Modalità ampliata</sys:String>
     <sys:String x:Key="LOCSettingsCovertAspectDVD">Confezione DVD</sys:String>
-    <sys:String x:Key="LOCSettingsCovertAspectEpicGamesStore">Epic Game Store</sys:String>
+    <sys:String x:Key="LOCSettingsCovertAspectEpicGamesStore">Epic Games Store</sys:String>
     <sys:String x:Key="LOCSettingsCovertAspectGogGalaxy2">GOG Galaxy 2.0</sys:String>
     <sys:String x:Key="LOCSettingsCovertAspectIgdb">IGDB</sys:String>
     <sys:String x:Key="LOCSettingsCovertAspectSquare">Quadrato</sys:String>
@@ -354,9 +354,9 @@ Selezionando l'opzione &quot;Aggiungi alla lista delle esclusioni&quot; i giochi
     <sys:String x:Key="LOCSettingsAfterGameClose">Dopo la chiusura del gioco:</sys:String>
     <sys:String x:Key="LOCSettingsPlaytimeUseDaysFormatLabel">Formato tempo di gioco per indicare il numero di giorni giocati</sys:String>
     <sys:String x:Key="LOCSettingsDatesFormatsLabel">Formato delle date:</sys:String>
-    <sys:String x:Key="LOCSettingsClearCacheWarn">Questo  ti farà uscire da tutti i servizi collegati. E' richiesto il riavvio dell'applicazione, desideri procedere?</sys:String>
+    <sys:String x:Key="LOCSettingsClearCacheWarn">Questo ti farà uscire da tutti i servizi collegati. È richiesto il riavvio dell'applicazione, desideri procedere?</sys:String>
     <sys:String x:Key="LOCSettingsClearCacheTitle">Ripulire la cache?</sys:String>
-    <sys:String x:Key="LOCSettingsSkinChangeRestart">E' richiesto il riavvio di Playnite per applicare il nuovo tema</sys:String>
+    <sys:String x:Key="LOCSettingsSkinChangeRestart">È richiesto il riavvio di Playnite per applicare il nuovo tema</sys:String>
     <sys:String x:Key="LOCSettingsGetThemes">Ottieni più temi</sys:String>
     <sys:String x:Key="LOCSettingsCreateThemes">Crea un nuovo tema</sys:String>
     <sys:String x:Key="LOCSettingsGetExtensions">Ottieni più estensioni</sys:String>
@@ -831,11 +831,11 @@ Maggiori informazioni su https://playnite.link/cefstartup</sys:String>
     <sys:String x:Key="LOCPLaytime100to500">da 100 a 500 ore</sys:String>
     <sys:String x:Key="LOCPLaytime500to1000">da 500 a 1000 ore</sys:String>
     <sys:String x:Key="LOCPLaytime1000plus">Più di 1000</sys:String>
-    <sys:String x:Key="LOCExtInstallationRestartNotif">Playnite deve essere riavviato per compeltare l'installazione. Desidera raivviare ora?</sys:String>
+    <sys:String x:Key="LOCExtInstallationRestartNotif">Playnite deve essere riavviato per completare l'installazione. Desideri riavviare ora?</sys:String>
     <sys:String x:Key="LOCGeneralExtensionPackageError">L'estensione non è confezionata correttamente</sys:String>
     <sys:String x:Key="LOCGeneralThemePackageError">Il tema non è stato impacchettato a dovere.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadError">L'estensione &quot;{0}&quot; non è stata caricata correttamente.</sys:String>
-    <sys:String x:Key="LOCSpecificExtensionSACLoadError"></sys:String>
+    <sys:String x:Key="LOCSpecificExtensionSACLoadError">L'estensione &quot;{0}&quot; non è riuscita a caricare correttamente perché Windows Smart App Control ne ha impedito il caricamento.</sys:String>
     <sys:String x:Key="LOCSpecificExtensionLoadSDKError">Impossibile caricare l'estensione &quot;{0}&quot;, l'attuale versione di Playnite non è supportata.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadError">Tema &quot;{0}&quot; non è stato caricato correttamente.</sys:String>
     <sys:String x:Key="LOCSpecificThemeLoadSDKError">Impossibile caricare il tema &quot;{0}&quot;, l'attuale versione di Playnite non è supportata.</sys:String>

@@ -461,7 +461,8 @@ namespace Playnite.Common
                 return true;
             }
 
-            if (Process.GetProcessesByName("nvda").HasItems())
+            if (Process.GetProcesses().Any(a => a.ProcessName.Equals("nvda", StringComparison.OrdinalIgnoreCase) ||
+                                                a.ProcessName.StartsWith("nvda_", StringComparison.OrdinalIgnoreCase)))
             {
                 return true;
             }
