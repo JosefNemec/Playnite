@@ -1094,5 +1094,8 @@ namespace Playnite.ViewModels
                 Dialogs.ShowErrorMessage(Resources.GetString("LOCAppStartupError") + "\n\n" + e.Message, Resources.GetString("LOCStartupError"));
             }
         }
+
+        public abstract void ShutdownApp();
+        public abstract void SwitchMode();
     }
 }

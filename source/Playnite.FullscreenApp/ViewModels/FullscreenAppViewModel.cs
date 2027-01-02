@@ -1262,5 +1262,16 @@ namespace Playnite.FullscreenApp.ViewModels
                 }
             }
         }
+
+        public override void ShutdownApp()
+        {
+            CloseView();
+            App.Quit(AppShutdownMode.Shutdown);
+        }
+
+        public override void SwitchMode()
+        {
+            SwitchToDesktopMode();
+        }
     }
 }

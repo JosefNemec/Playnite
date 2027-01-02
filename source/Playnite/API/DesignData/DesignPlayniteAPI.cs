@@ -101,6 +101,56 @@ namespace Playnite.API.DesignData
             throw new NotImplementedException();
         }
 
+        public void ShutdownPlaynite()
+        {
+            throw new NotImplementedException();
+        }
+
+        public void RestartPlaynite()
+        {
+            throw new NotImplementedException();
+        }
+
+        public void RestartPlayniteInSafeMode()
+        {
+            throw new NotImplementedException();
+        }
+
+        public void SwitchMode()
+        {
+            throw new NotImplementedException();
+        }
+
+        public void ShutdownSystem()
+        {
+            throw new NotImplementedException();
+        }
+
+        public void HibernateSystem()
+        {
+            throw new NotImplementedException();
+        }
+
+        public void SleepSystem()
+        {
+            throw new NotImplementedException();
+        }
+
+        public void RestartSystem()
+        {
+            throw new NotImplementedException();
+        }
+
+        public void LockSystem()
+        {
+            throw new NotImplementedException();
+        }
+
+        public void LogoutUser()
+        {
+            throw new NotImplementedException();
+        }
+
         public string ExpandGameVariables(Game game, string inputString, string emulatorDir)
         {
             throw new NotImplementedException();

@@ -156,6 +156,56 @@ namespace Playnite.SDK
         /// </summary>
         /// <returns></returns>
         IReadOnlyList<IGamepad> GetConnectedControllers2();
+
+        /// <summary>
+        ///
+        /// </summary>
+        void ShutdownPlaynite();
+
+        /// <summary>
+        ///
+        /// </summary>
+        void RestartPlaynite();
+
+        /// <summary>
+        ///
+        /// </summary>
+        void RestartPlayniteInSafeMode();
+
+        /// <summary>
+        ///
+        /// </summary>
+        void SwitchMode();
+
+        /// <summary>
+        ///
+        /// </summary>
+        void ShutdownSystem();
+
+        /// <summary>
+        ///
+        /// </summary>
+        void HibernateSystem();
+
+        /// <summary>
+        ///
+        /// </summary>
+        void SleepSystem();
+
+        /// <summary>
+        ///
+        /// </summary>
+        void RestartSystem();
+
+        /// <summary>
+        ///
+        /// </summary>
+        void LockSystem();
+
+        /// <summary>
+        ///
+        /// </summary>
+        void LogoutUser();
     }
 
     /// <summary>
